@@ -5,7 +5,7 @@
 
 window.AVANCEMENT = {
   maj: "24/11/2026",
-  par: "Loris",
+  par: "Eliott",
 
   prochaine: {
     titre: "Choisir la brique digitale du magasin compact",
@@ -70,6 +70,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "24/11/2026", qui: "Eliott", quoi: "Présentation « Notre proposition » refaite (V3, 9 slides) dans 12 Notre proposition : 4 mises en place pour faire venir les jeunes au Compact (pièce projetée, prix chez toi, reprise immédiate, vélo cargo en 2 h), justifiées par l'achat additionnel en magasin, avec pour chacune ce qui existe déjà et notre apport. Sources dans SOURCES.md. À valider à trois." },
     { date: "24/11/2026", qui: "Loris", quoi: "Ajout des versions finales de Loris : dossier ciblage et positionnement (04 et 07, à valider), PV courte, kit crash-test, oral, dossier Gen Z V3, pilotage agile, et une veille Session 1 en complément (21 infos, angle Gen Z, sans remplacer celle d'Eliott et Tobias)." },
     { date: "24/11/2026", qui: "Tobias", quoi: "Ajout du cours Veille stratégique Session 1 (PDF) dans 01 Consignes et cours." },
     { date: "24/11/2026", qui: "Tobias", quoi: "Présentation orale de la veille Session 1 : 11 slides en PDF (une idée par slide), générée depuis veille.json." },
