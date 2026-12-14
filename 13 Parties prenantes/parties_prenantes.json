@@ -1,0 +1,175 @@
+{
+  "titre": "Parties prenantes du projet",
+  "sous_titre": "Les 4 mises en place pour faire venir les jeunes aux IKEA Compact : pièce projetée (garder / remplacer), prix chez toi, reprise immédiate, vélo cargo en 2 h.",
+  "date": "14/12/2026",
+  "note_niveaux": "Influence = capacité à faire réussir ou bloquer le projet. Intérêt = ce que le projet change pour eux. Les niveaux sont une estimation de l'équipe, pas une donnée mesurée : à revoir après les entretiens.",
+  "acteurs": [
+    {
+      "categorie": "IKEA",
+      "acteur": "Inter IKEA",
+      "attentes": "Propriétaire du concept et de la marque. Veut des services cohérents avec l'image IKEA et reproductibles dans d'autres pays.",
+      "influence": "Forte",
+      "interet": "Moyen",
+      "implication": "Présenter le concept tôt. Faire valider l'usage de la marque, de Kreativ et du parcours avant tout pilote.",
+      "sources": ["angers"]
+    },
+    {
+      "categorie": "IKEA",
+      "acteur": "Ingka (IKEA France)",
+      "attentes": "Principal franchisé, il exploite les magasins en France. Veut que les Compact attirent assez de monde pour être rentables : aux États-Unis, des petits formats ont fermé en moins d'un an.",
+      "influence": "Forte",
+      "interet": "Fort",
+      "implication": "Sponsor du projet. Co-construire le budget en 2 scénarios et choisir avec lui un Compact pilote.",
+      "sources": ["angers", "emarketer"]
+    },
+    {
+      "categorie": "IKEA",
+      "acteur": "Directions des magasins Compact",
+      "attentes": "Objectifs de ventes locaux avec peu de place (2 000 à 3 500 m²). Chaque m² donné à la projection ou au comptoir de reprise est pris aux rayons.",
+      "influence": "Moyenne",
+      "interet": "Fort",
+      "implication": "Choisir avec elles l'emplacement de la zone de projection et du comptoir. Suivre le panier moyen chaque mois.",
+      "sources": ["lsa", "angers"]
+    },
+    {
+      "categorie": "IKEA",
+      "acteur": "Salariés des Compact",
+      "attentes": "Une trentaine par magasin. Veulent des process simples (estimer une reprise, lancer une projection) sans surcharge. Le conseil humain est ce que les clients saluent.",
+      "influence": "Moyenne",
+      "interet": "Fort",
+      "implication": "Les former, tester le parcours avec eux avant l'ouverture et recueillir leurs retours chaque semaine pendant le pilote.",
+      "sources": ["angers", "avis_positif"]
+    },
+    {
+      "categorie": "IKEA",
+      "acteur": "Équipes digitales (appli IKEA, Kreativ)",
+      "attentes": "Faisabilité technique : envoyer le scan de la pièce vers la projection, afficher le prix livré, déduire la reprise du panier. Protection des données des clients.",
+      "influence": "Forte",
+      "interet": "Moyen",
+      "implication": "Ateliers de cadrage dès le départ. Rédiger avec elles le cahier des charges (export du plan, calcul du prix livré).",
+      "sources": ["app_store", "engadget"]
+    },
+    {
+      "categorie": "Clients",
+      "acteur": "Jeunes de 18 à 29 ans (Léa, Noah, Inès)",
+      "attentes": "Notre cible. Souvent sans voiture (plus d'un ménage de moins de 30 ans sur trois). Veulent connaître le coût complet tôt, se faire livrer vite et revendre leurs anciens meubles facilement.",
+      "influence": "Faible",
+      "interet": "Fort",
+      "implication": "Faire les 12 entretiens prévus. Les faire tester le parcours pendant le pilote et mesurer leur retour chez IKEA à 12-24 mois.",
+      "sources": ["insee"]
+    },
+    {
+      "categorie": "Clients",
+      "acteur": "Clients actuels des villes moyennes",
+      "attentes": "Ne plus faire la route jusqu'au grand IKEA, mais avoir accès à tout le catalogue alors que le Compact n'en stocke qu'une partie.",
+      "influence": "Faible",
+      "interet": "Moyen",
+      "implication": "Les informer des nouveaux services. Vérifier que les créneaux de projection ne gênent pas leurs achats.",
+      "sources": ["angers"]
+    },
+    {
+      "categorie": "Partenaires",
+      "acteur": "Transporteurs partenaires (ex. Trusk)",
+      "attentes": "Volumes réguliers et créneaux tenables. Côté clients, leurs annulations de dernière minute sont un irritant majeur.",
+      "influence": "Moyenne",
+      "interet": "Moyen",
+      "implication": "Contrat avec créneaux garantis et prix fixe. Suivre la ponctualité chaque semaine.",
+      "sources": ["avis_negatif"]
+    },
+    {
+      "categorie": "Partenaires",
+      "acteur": "Olvo (vélos cargo)",
+      "attentes": "Livre déjà des magasins IKEA de centre-ville en vélo cargo. Veut des volumes suffisants et un rayon de livraison réaliste.",
+      "influence": "Moyenne",
+      "interet": "Fort",
+      "implication": "Monter le pilote de livraison en 2 h avec lui : rayon, créneaux, prix fixe.",
+      "sources": ["neozone"]
+    },
+    {
+      "categorie": "Partenaires",
+      "acteur": "Centres commerciaux (ex. Altarea, Family Village)",
+      "attentes": "IKEA leur amène du trafic. Veulent que ça dure et que ça profite aux autres boutiques.",
+      "influence": "Moyenne",
+      "interet": "Moyen",
+      "implication": "Négocier l'espace, la signalétique et une communication commune à l'ouverture des services.",
+      "sources": ["altarea", "lsa"]
+    },
+    {
+      "categorie": "Partenaires",
+      "acteur": "Fournisseur de projection au sol (à trouver)",
+      "attentes": "Un contrat d'installation et de maintenance. Des spécialistes existent déjà, par exemple Lifesize Plans.",
+      "influence": "Faible",
+      "interet": "Moyen",
+      "implication": "Demander des devis pour le budget, puis lancer un appel d'offres si le projet est retenu.",
+      "sources": ["lifesize"]
+    },
+    {
+      "categorie": "Concurrents",
+      "acteur": "Leboncoin",
+      "attentes": "Capte la revente de meubles entre particuliers et livre dès 19,49 €. La reprise immédiate lui prend une partie de ce marché.",
+      "influence": "Moyenne",
+      "interet": "Moyen",
+      "implication": "Veille sur ses prix et services. Montrer en quoi la reprise IKEA est plus simple.",
+      "sources": ["ecommerce_nation"]
+    },
+    {
+      "categorie": "Concurrents",
+      "acteur": "Enseignes et magasins indépendants d'ameublement",
+      "attentes": "IKEA devient un concurrent de poids de plus dans les villes où un Compact ouvre.",
+      "influence": "Faible",
+      "interet": "Moyen",
+      "implication": "Veille locale autour de chaque Compact.",
+      "sources": ["angers"]
+    },
+    {
+      "categorie": "Acteurs publics",
+      "acteur": "Mairies et agglomérations",
+      "attentes": "Emploi local, attractivité, circulation et stationnement des vélos cargo.",
+      "influence": "Moyenne",
+      "interet": "Moyen",
+      "implication": "Les rencontrer avant le pilote de vélo cargo (autorisations, zones de livraison). Mettre en avant les emplois créés.",
+      "sources": ["angers"]
+    },
+    {
+      "categorie": "Acteurs publics",
+      "acteur": "Filière du réemploi et du recyclage des meubles",
+      "attentes": "À confirmer : règles sur les meubles repris et sur ce qu'IKEA en fait ensuite.",
+      "influence": "Moyenne",
+      "interet": "Moyen",
+      "implication": "À identifier : faire une recherche avant le dossier final.",
+      "sources": []
+    },
+    {
+      "categorie": "Projet école",
+      "acteur": "Profs et jury Ynov",
+      "attentes": "Un dossier rigoureux : sources, faisabilité, budget en 2 scénarios, arbitrages justifiés.",
+      "influence": "Forte",
+      "interet": "Fort",
+      "implication": "Suivre les consignes de chaque session et faire valider les choix aux points d'étape.",
+      "sources": []
+    },
+    {
+      "categorie": "Projet école",
+      "acteur": "Équipe IKÉASTRE (Loris, Tobias, Eliott)",
+      "attentes": "Rendre un dossier final de 10 à 12 pages cohérent et validé à trois.",
+      "influence": "Forte",
+      "interet": "Fort",
+      "implication": "Synchroniser le dépôt, tenir à jour la page d'avancement, valider à trois les changements.",
+      "sources": []
+    }
+  ],
+  "sources": {
+    "angers": "Angers Magazine, « IKEA a ouvert à l'Atoll », 04/12/2026 — https://angersmagazine.fr/articles/ikea-angers-atoll-beaucouze-magasin-compact-ouvert/",
+    "emarketer": "eMarketer, Z. Stambor, « Ikea's small-format strategy gets a reality check », 05/10/2026 — https://www.emarketer.com/content/ikea-small-format-store-closures-retail-strategy",
+    "lsa": "LSA, « Ikea ouvre un deuxième magasin sous son format compact près du Mans », juillet 2026 — https://www.lsa-conso.fr/ikea-ouvre-un-deuxieme-magasin-a-son-format-compact-au-mans,466560/",
+    "avis_positif": "Trustpilot, avis de Philippe Adjibi, 22/11/2026 — https://fr.trustpilot.com/reviews/6b02d54c5ea43552cbc87357",
+    "avis_negatif": "Trustpilot, avis « IKEA /TRUSK 2 lapins de suite », 12/12/2026 — https://fr.trustpilot.com/reviews/6b1d1b27f511096568d146e0",
+    "app_store": "App Store, appli IKEA France, consultée le 24/11/2026 — https://apps.apple.com/fr/app/ikea/id1452164827",
+    "engadget": "Engadget, S. Dent, 22/06/2022 — https://www.engadget.com/ikea-ar-app-lets-you-preview-its-furniture-in-your-own-house-130004284.html",
+    "insee": "Insee, Équipement des ménages en voiture (données 2023), 25/06/2026 — https://www.insee.fr/fr/statistiques/8670751",
+    "neozone": "Neozone, M. Odilon, mis à jour le 22/12/2025 — https://www.neozone.org/ecologie-planete/ikea-la-livraison-en-velo-cargo-pour-reduire-son-empreinte-carbone/",
+    "altarea": "Altarea Commerce, communiqué du 27/05/2026 — https://www.altarea.com/wp-content/uploads/communiques/Altarea-Commerce_CP-IKEA-27-Mai-1.pdf",
+    "lifesize": "Lifesize Plans, consulté le 14/12/2026 — https://www.lifesizeplans.com/",
+    "ecommerce_nation": "Ecommerce Nation, 05/05/2025 — https://www.ecommerce-nation.fr/actualites-leboncoin-relais-colis-livraison-xl"
+  }
+}
