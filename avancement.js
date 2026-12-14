@@ -4,13 +4,13 @@
 // Liens : chemins relatifs depuis la racine du dépôt.
 
 window.AVANCEMENT = {
-  maj: "24/11/2026",
+  maj: "14/12/2026",
   par: "Eliott",
 
   prochaine: {
-    titre: "Choisir la brique digitale du magasin compact",
-    detail: "Le cours demande une expérience digitale pour 2030. La veille donne quatre pistes : scanner sa pièce (IKEA Kreativ), retrait de commandes, reprise des meubles usagés, assistant IA. À trancher à trois avant la Session 2.",
-    qui: "L'équipe"
+    titre: "Dossier final PFR Bloc 1 (10 à 12 pages)",
+    detail: "Notre proposition V3 est validée à trois et la brique digitale 2030 est choisie : la pièce projetée au sol (scan IKEA Kreativ). Il reste la synthèse décisionnelle, le business model, le budget en 2 scénarios, puis l'assemblage du dossier.",
+    qui: "Eliott"
   },
 
   cours: {
@@ -19,10 +19,10 @@ window.AVANCEMENT = {
     etapes: [
       { session: "Session 1", titre: "Veille stratégique", detail: "Grille des 8 champs : 17 informations sourcées sur les magasins compacts, angle MARKET. Plus les 5 dimensions, les réponses aux 5 questions MARKET et le plan de veille continue.", etat: "fait",
         liens: [["PDF", "09 Veille stratégique/Veille stratégique IKEA compacts.pdf"], ["Excel", "09 Veille stratégique/Veille stratégique IKEA compacts.xlsx"], ["Grille du cours", "09 Veille stratégique/Grille de veille (modèle du cours).xlsx"], ["Présentation", "09 Veille stratégique/Présentation veille Session 1.pdf"]] },
-      { session: "Session 2", titre: "Synthèse décisionnelle", detail: "Hiérarchiser les tendances et en tirer les décisions.", etat: "à faire" },
-      { session: "Sessions 3-4", titre: "Business model", detail: "Comment le projet crée de la valeur.", etat: "à faire" },
-      { session: "Session 5", titre: "Budget et arbitrages", detail: "Deux scénarios chiffrés, choix justifiés.", etat: "à faire" },
-      { session: "Session 6", titre: "Recommandations et dossier final", detail: "Assembler le dossier de 10 à 12 pages.", etat: "à faire" }
+      { session: "Session 2", titre: "Synthèse décisionnelle", qui: "Eliott", detail: "Hiérarchiser les tendances et en tirer les décisions.", etat: "à faire" },
+      { session: "Sessions 3-4", titre: "Business model", qui: "Eliott", detail: "Comment le projet crée de la valeur.", etat: "à faire" },
+      { session: "Session 5", titre: "Budget et arbitrages", qui: "Eliott", detail: "Deux scénarios chiffrés, choix justifiés.", etat: "à faire" },
+      { session: "Session 6", titre: "Recommandations et dossier final", qui: "Eliott", detail: "Assembler le dossier de 10 à 12 pages.", etat: "à faire" }
     ]
   },
 
@@ -30,17 +30,15 @@ window.AVANCEMENT = {
     { num: "01", titre: "Segmentation", etat: "fait", lien: "IKEA - Envoi livrables PFR/01 Segmentation IKEA Gen Z.pdf" },
     { num: "02", titre: "Personas", etat: "fait", lien: "IKEA - Envoi livrables PFR/02 Personas IKEA Gen Z.pdf" },
     { num: "03", titre: "Veille concurrentielle sourcée", etat: "fait", lien: "IKEA - Envoi livrables PFR/03 Veille concurrentielle sourcee.xlsx" },
-    { num: "04", titre: "Positionnement", etat: "à confirmer", note: "Version Loris (dossier B3CPDM du 23/11) à valider à trois ; le mapping d'équipe reste dans le dossier stratégique p. 6-7.", lien: "11 Ciblage et positionnement (Loris)/IKEASTRE_B3CPDM_Ciblage-Positionnement_2026-11-23.pdf" },
+    { num: "04", titre: "Positionnement", etat: "fait", note: "Version Loris (dossier B3CPDM du 23/11), validée le 14/12.", lien: "11 Ciblage et positionnement (Loris)/IKEASTRE_B3CPDM_Ciblage-Positionnement_2026-11-23.pdf" },
     { num: "05", titre: "Canvas", etat: "fait", note: "Dans le dossier stratégique, p. 12.", lien: "IKEA - Envoi livrables PFR/03-06 Dossier strategique (mapping, canvas, promesse).pdf" },
     { num: "06", titre: "Promesse", etat: "fait", note: "Dans le dossier stratégique, p. 13.", lien: "IKEA - Envoi livrables PFR/03-06 Dossier strategique (mapping, canvas, promesse).pdf" },
-    { num: "07", titre: "Note d'arbitrage", etat: "à confirmer", note: "Version Loris dans le dossier B3CPDM du 23/11, à valider à trois.", lien: "11 Ciblage et positionnement (Loris)/IKEASTRE_B3CPDM_Ciblage-Positionnement_2026-11-23.pdf" }
+    { num: "07", titre: "Note d'arbitrage", etat: "fait", note: "Version Loris (dossier B3CPDM du 23/11), validée le 14/12.", lien: "11 Ciblage et positionnement (Loris)/IKEASTRE_B3CPDM_Ciblage-Positionnement_2026-11-23.pdf" }
   ],
 
   campagne: [
     { titre: "Reel « Des meubles pour tous les rebondissements »", etat: "fait", lien: "05 Campagne/Vidéo IKEA/IKEA - Des meubles pour tous les rebondissements.mp4" },
-    { titre: "Affiche « 67 raisons de refaire ta déco »", etat: "à confirmer", note: "Notée faite dans le backlog, mais aucun fichier dans le dépôt." },
     { titre: "Carrousel Instagram des faux produits", etat: "à faire" },
-    { titre: "Vidéo des noms lus à voix haute", etat: "à faire" },
     { titre: "5 posts décalés sur X", etat: "à faire" },
     { titre: "Indicateurs de campagne", etat: "à faire" },
     { titre: "Contrôle conformité (mention « concept académique »)", etat: "à faire" },
@@ -51,7 +49,7 @@ window.AVANCEMENT = {
   attente: [
     { quoi: "Accepter l'invitation au dépôt GitHub (compte tbsrgt)", qui: "Tobias" },
     { quoi: "Tester les hypothèses clients auprès de vrais clients : aucune n'est validée", qui: "L'équipe" },
-    { quoi: "Répartir les livrables de campagne : aucun responsable attribué", qui: "L'équipe" }
+    { quoi: "Carrousel des faux produits et 5 posts sur X : responsable à désigner", qui: "L'équipe" }
   ],
 
   documents: [
@@ -70,6 +68,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "14/12/2026", qui: "Eliott", quoi: "Décisions : Notre proposition V3 validée à trois ; brique digitale 2030 = pièce projetée au sol (IKEA Kreativ) ; positionnement (04) et note d'arbitrage (07) de Loris validés tels quels ; campagne réduite au carrousel des faux produits et aux 5 posts sur X (vidéo des noms et affiche abandonnées) ; Eliott fait les sessions 2 à 6 du cours de veille, cap sur le dossier final." },
     { date: "24/11/2026", qui: "Eliott", quoi: "Présentation « Notre proposition » refaite (V3, 9 slides) dans 12 Notre proposition : 4 mises en place pour faire venir les jeunes au Compact (pièce projetée, prix chez toi, reprise immédiate, vélo cargo en 2 h), justifiées par l'achat additionnel en magasin, avec pour chacune ce qui existe déjà et notre apport. Sources dans SOURCES.md. À valider à trois." },
     { date: "24/11/2026", qui: "Loris", quoi: "Ajout des versions finales de Loris : dossier ciblage et positionnement (04 et 07, à valider), PV courte, kit crash-test, oral, dossier Gen Z V3, pilotage agile, et une veille Session 1 en complément (21 infos, angle Gen Z, sans remplacer celle d'Eliott et Tobias)." },
     { date: "24/11/2026", qui: "Tobias", quoi: "Ajout du cours Veille stratégique Session 1 (PDF) dans 01 Consignes et cours." },
