@@ -53,6 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
+    ["Tableau objectifs / KPI (3 objectifs SMART, séance 02 Cadrage stratégique)", "14 Objectifs et KPI/Objectifs et KPI IKEA.pdf"],
     ["Parties prenantes (17 acteurs, influence, intérêt, implication)", "13 Parties prenantes/Parties prenantes IKEA.pdf"],
     ["Dossier ciblage et positionnement (Loris)", "11 Ciblage et positionnement (Loris)/IKEASTRE_B3CPDM_Ciblage-Positionnement_2026-11-23.pdf"],
     ["Veille stratégique, version complémentaire (Loris)", "09 Veille stratégique/Version Loris (complément)/IKEASTRE_Veille-strategique_Grille_2026-11-24.pdf"],
@@ -69,6 +70,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "14/12/2026", qui: "Eliott", quoi: "Nouveau dossier 14 Objectifs et KPI (cours Cadrage stratégique & roadmap, séance 02) : 3 objectifs SMART pour un Compact pilote de mars à août 2027. Business : panier moyen +15 % avec la pièce projetée ; marketing : 1 000 jeunes utilisateurs ; expérience : 90 % de livraisons vélo cargo dans le créneau de 2 h. Cibles à valider à trois." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Nouveau dossier 13 Parties prenantes : 17 acteurs (IKEA, clients, partenaires, concurrents, acteurs publics, projet école) avec attentes, influence, intérêt et implication à prévoir. Niveaux estimés par l'équipe, à revoir après les entretiens. Excel + PDF générés par build.py depuis parties_prenantes.json." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Notre proposition, slide 4 revue : la projection au sol existe déjà (showrooms Lifesize Plans, tapis projetés chez IKEA en 2018, Kreativ qui efface les meubles). Notre apport devient « garder / remplacer » : ta pièce projetée avec tes meubles actuels, tu choisis quoi remplacer, la reprise des meubles IKEA se déduit du panier en direct. Sources ajoutées dans SOURCES.md, PDF régénéré. À signaler à Loris et Tobias (livrable validé)." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Décisions : Notre proposition V3 validée à trois ; brique digitale 2030 = pièce projetée au sol (IKEA Kreativ) ; positionnement (04) et note d'arbitrage (07) de Loris validés tels quels ; campagne réduite au carrousel des faux produits et aux 5 posts sur X (vidéo des noms et affiche abandonnées) ; Eliott fait les sessions 2 à 6 du cours de veille, cap sur le dossier final." },
