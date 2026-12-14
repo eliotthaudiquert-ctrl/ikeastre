@@ -77,17 +77,17 @@ slide("Pourquoi des Compact", '''
 <div class="box jaune mt32"><p><b>Ce qu'on en tire :</b> sur le site, on achète ce qu'on est venu chercher. En magasin, on ajoute la lampe, le plaid, les cadres. IKEA prévoit 10 Compact de plus d'ici 2030 : nos 4 mises en place servent à y faire venir les jeunes.</p></div>''',
       "Deseret News, 30/01/2012 (A. Penn) · Criteo Shopper Story France, 2017 · Inter IKEA, 16/10/2025 · IKEA France, 01/06/2026")
 
-# 4. La pièce projetée
+# 4. La pièce projetée (14/12/2026 : + garder / remplacer avec la reprise déduite)
 slide("1 · La pièce projetée", mise_en_place(1, "La pièce projetée.",
-    "Ton studio, à taille réelle, au milieu du magasin.",
-    ["Chez toi, tu scannes ta pièce avec l'appli IKEA.",
-     "Au Compact, ton plan est projeté au sol, à l'échelle 1.",
-     "Tu y places les vrais meubles et tu vois ce qui rentre."],
+    "Ta pièce à taille réelle, avec tes meubles : tu gardes ou tu remplaces.",
+    ["Chez toi, tu scannes ta pièce avec l'appli IKEA, meubles compris.",
+     "Au Compact, elle est projetée au sol, à l'échelle 1, avec tes meubles actuels.",
+     "Tu choisis quoi garder ou remplacer : la reprise de tes meubles IKEA remplacés se déduit du panier."],
     chiffre("≈60", "%", "des achats IKEA ne sont pas prévus : voir sa pièce en vrai, c'est voir aussi ce qui manque autour.") +
-    '<p class="note mt8">Un Compact est plus petit qu\'un grand IKEA : la projection montre ta pièce, pas une pièce témoin.</p>',
-    "Le scan de pièce dans l'appli (IKEA Kreativ). Des outils de plan en 3D sur écran chez d'autres enseignes.",
-    "Passer de l'écran au sol, à taille réelle, avec les vrais meubles. Pas d'équivalent trouvé dans nos recherches."),
-      "App Store, appli IKEA France, consultée le 24/11/2026 · Deseret News, 30/01/2012 · Altarea, 27/05/2026")
+    '<p class="note mt8">La reprise est déduite tout de suite, sur place : elle se dépense dans le magasin.</p>',
+    "Des plans projetés à taille réelle (showrooms Lifesize Plans), des tapis projetés au sol chez IKEA (2018), Kreativ qui efface tes meubles, le rachat IKEA.",
+    "Tout relier : ta vraie pièce au sol, tu choisis quoi remplacer, la reprise se déduit en direct. Pas trouvé ailleurs dans nos recherches."),
+      "App Store, appli IKEA France, 24/11/2026 · Engadget, 22/06/2022 · Lifesize Plans · AV Interactive, 08/05/2018 · ikea.com/fr, page Reprise")
 
 # 5. Le prix chez toi
 slide("2 · Le prix chez toi", mise_en_place(2, "Le prix chez toi.",
@@ -147,7 +147,7 @@ slide("En résumé", '''
 <div class="eyebrow bleu">En résumé</div>
 <h1 class="h2">4 mises en place, 4 raisons.</h1>
 <table class="recap mt24"><thead><tr><th style="width:30%">On met en place</th><th>Pourquoi</th></tr></thead><tbody>
-<tr><td><b>1. La pièce projetée</b></td><td>On voit sa pièce en vrai, et on voit ce qui manque autour : en magasin, on achète plus que prévu.</td></tr>
+<tr><td><b>1. La pièce projetée</b></td><td>On voit sa pièce en vrai, on choisit quoi remplacer et la reprise se déduit : en magasin, on achète plus que prévu.</td></tr>
 <tr><td><b>2. Le prix chez toi</b></td><td>La livraison est le premier irritant (1,4/5). Le coût complet connu tôt, c'est un panier qu'on ose compléter.</td></tr>
 <tr><td><b>3. La reprise immédiate</b></td><td>1 meuble sur 4 est d'occasion. Le bon se dépense sur place, dans la foulée.</td></tr>
 <tr><td><b>4. Le vélo cargo en 2 h</b></td><td>Un tiers des jeunes ménages n'a pas de voiture. Livrés, ils ne sont plus limités à ce qu'ils portent.</td></tr>
