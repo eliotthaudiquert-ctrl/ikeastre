@@ -53,6 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
+    ["Récap du projet en une page, pour l'expliquer simplement (vision, problématique, mises en place, campagne, objectifs)", "19 Récap projet/Récap projet IKEA.pdf"],
     ["Présentation animée de tout le projet pour la classe (20 sections, backlog cliquable, 6 visuels de campagne, vidéo) : ouvrir index.html", "18 Présentation du projet/index.html"],
     ["Répartition des tâches du backlog (un tiers chacun : 13 points d'effort sur 39 par personne)", "17 Répartition des tâches/Répartition des tâches IKEA.pdf"],
     ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 22 user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
@@ -74,6 +75,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "17/12/2026", qui: "Loris", quoi: "19 Récap projet : PDF d'une page pour expliquer le projet à la prof (vision, problématique, ce qu'on a compris, cible, positionnement et promesse, les 7 mises en place du pilote 2028, campagne, 4 objectifs, trajectoire et budget). Sans backlog. Repris de la note de cadrage et du positionnement." },
     { date: "17/12/2026", qui: "Loris", quoi: "18 Présentation du projet (ex-18 Présentation backlog) : site animé qui présente tout le projet (brief, constat, marché, cible et personas, positionnement, piliers, proposition, pièce projetée, campagne avec les 6 faux produits AURÅFÄRM… BLÖKÜS en galerie défilante, vidéo, viralité, objectifs, arbitrages, backlog cliquable, risques, trajectoire et budget, hypothèses). Contenu repris de la note de cadrage, du positionnement, de la proposition et du backlog, sans rien ajouter." },
     { date: "17/12/2026", qui: "Loris", quoi: "18 Présentation backlog refaite en site animé, DA du site IKEA (cartes produit, boutons pilule) : défilement slide par slide, apparitions animées, compteurs, explorateur du backlog avec recherche et filtres MoSCoW, fiche latérale par fonctionnalité (user stories, critères, accessibilité), traçabilité interactive. Animations coupées si l'ordinateur demande moins de mouvement. Remplace la version précédente." },
     { date: "17/12/2026", qui: "Loris", quoi: "Slides de présentation du backlog à la classe dans 18 Présentation backlog : site d'une page (index.html, flèches ← →, F plein écran, N notes) + PDF de secours. Généré depuis 16 Backlog/build.py, donc à jour si le backlog change (relancer python build.py). Ajouté au site Vercel en /backlog au prochain déploiement." },
