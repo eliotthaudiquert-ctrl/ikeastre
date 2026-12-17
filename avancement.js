@@ -57,7 +57,7 @@ window.AVANCEMENT = {
     ["Présentation animée de tout le projet pour la classe (20 sections, backlog cliquable, 6 visuels de campagne, vidéo) : ouvrir index.html", "18 Présentation du projet/index.html"],
     ["Répartition des tâches du backlog (un tiers chacun : 13 points d'effort sur 39 par personne)", "17 Répartition des tâches/Répartition des tâches IKEA.pdf"],
     ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 22 user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
-    ["Note de cadrage (3 p., 4 objectifs SMART, trajectoire 2027-2031, budget, risques, 30 sources)", "15 Note de cadrage/Note de cadrage IKEA.pdf"],
+    ["Note de cadrage (3 p., user story principale, 4 objectifs SMART, trajectoire 2027-2031, budget, risques, 30 sources)", "15 Note de cadrage/Note de cadrage IKEA.pdf"],
     ["Tableau objectifs / KPI (3 objectifs SMART à 2030, séance 02 Cadrage stratégique)", "14 Objectifs et KPI/Objectifs et KPI IKEA.pdf"],
     ["Parties prenantes (17 acteurs, influence, intérêt, implication)", "13 Parties prenantes/Parties prenantes IKEA.pdf"],
     ["Dossier ciblage et positionnement (Loris)", "11 Ciblage et positionnement (Loris)/IKEASTRE_B3CPDM_Ciblage-Positionnement_2026-11-23.pdf"],
@@ -75,6 +75,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "17/12/2026", qui: "Tobias", quoi: "15 Note de cadrage : ajout de la user story principale (persona Léa) dans la partie 01, sous le besoin réel, avec son critère de réussite relié au backlog (F01 à F04) ; PDF régénéré. À valider à trois." },
     { date: "17/12/2026", qui: "Loris", quoi: "19 Récap projet : PDF d'une page pour expliquer le projet à la prof (vision, problématique, ce qu'on a compris, cible, positionnement et promesse, les 7 mises en place du pilote 2028, campagne, 4 objectifs, trajectoire et budget). Sans backlog. Repris de la note de cadrage et du positionnement." },
     { date: "17/12/2026", qui: "Loris", quoi: "18 Présentation du projet (ex-18 Présentation backlog) : site animé qui présente tout le projet (brief, constat, marché, cible et personas, positionnement, piliers, proposition, pièce projetée, campagne avec les 6 faux produits AURÅFÄRM… BLÖKÜS en galerie défilante, vidéo, viralité, objectifs, arbitrages, backlog cliquable, risques, trajectoire et budget, hypothèses). Contenu repris de la note de cadrage, du positionnement, de la proposition et du backlog, sans rien ajouter." },
     { date: "17/12/2026", qui: "Loris", quoi: "18 Présentation backlog refaite en site animé, DA du site IKEA (cartes produit, boutons pilule) : défilement slide par slide, apparitions animées, compteurs, explorateur du backlog avec recherche et filtres MoSCoW, fiche latérale par fonctionnalité (user stories, critères, accessibilité), traçabilité interactive. Animations coupées si l'ordinateur demande moins de mouvement. Remplace la version précédente." },

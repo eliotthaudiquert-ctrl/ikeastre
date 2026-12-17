@@ -55,3 +55,6 @@ Statut : note déposée sur le dépôt le 17/12/2026 avec l'accord d'Eliott, pou
 ## Ajouts du 15/12 (après la V1 de la note)
 - Système de viralité (partie 04 de la note) : 4 moments filmables (pièce projetée, atelier de personnalisation, DJ sets, faux produits) ; le jeune poste par envie, SANS récompense ; amorce par micro-influenceurs locaux, puis IKEA reposte les jeunes. Lié à l'objectif notoriété. Risque ajouté : « la boucle ne démarre pas » (Tobias).
 - Annexe : journal simulé de 5 échanges avec « Direction marketing IKEA France (simulée) » (rôle, aucun nom réel) : 13/10 brief, 16/10 Compact plutôt que grands IKEA, 24/11 projection payée par IKEA + preuve avant 2030, 14/12 vélo cargo retiré, 15/12 réunion de cadrage.
+
+## Ajout du 17/12 (Tobias)
+- User story principale (partie 01, sous le besoin réel) : « En tant que jeune de 18 à 25 ans qui s'installe pour la première fois, sans voiture et avec un budget serré, je veux voir mes futurs meubles dans ma pièce et m'équiper au Compact en une seule visite, en venant en bus ou en tram, afin d'emménager vite, sûre de mes choix et sans dépasser mon budget. » Critère de réussite relié au backlog : F01, F02, F03, F04 ; déclinée en 22 user stories (dossier 16).
