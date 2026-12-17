@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "rm -rf site && mkdir -p site/assets && cp Avancement.html site/index.html && cp avancement.js site/ && cp assets/ikea-logo.png site/assets/ && mkdir -p site/backlog && cp \"18 Présentation backlog/index.html\" site/backlog/index.html",
+  "buildCommand": "rm -rf site && mkdir -p site/assets && cp Avancement.html site/index.html && cp avancement.js site/ && cp assets/ikea-logo.png site/assets/ && mkdir -p site/presentation && cp -R \"18 Présentation du projet/index.html\" \"18 Présentation du projet/medias\" site/presentation/",
   "outputDirectory": "site",
   "headers": [
     {

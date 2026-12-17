@@ -40,7 +40,7 @@ Loris, Tobias, Eliott (groupe « PFR IKÉASTRE » sur Teams). Projet académique
 | `15 Note de cadrage` | Note de cadrage V1 (15/12) : PDF 3 p., sources dans `SOURCES-recherche.md`, choix dans `DECISIONS.md` |
 | `16 Backlog` | Cours Cadrage stratégique & roadmap, séance 04 : backlog fonctionnel initial (F01-F15, user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité). Données dans `build.py`, `python build.py` régénère Excel, HTML et PDF. Priorités = proposition à valider à trois |
 | `17 Répartition des tâches` | Répartition des 15 fonctionnalités du backlog : un tiers chacun (points d'effort par user story, faible 1 / moyen 2 / fort 3 ; 2 Must, 2 Should, 1 Could par personne). `python build.py` lit `16 Backlog/build.py` et régénère Excel, HTML et PDF |
-| `18 Présentation backlog` | Présentation animée du backlog pour la classe (17/12) : `index.html` = site d'une page, DA site IKEA (molette ou ← → slide par slide, F plein écran, N notes, clic sur une fonctionnalité = fiche complète), + PDF de secours. `python build.py` les régénère depuis `16 Backlog/build.py` |
+| `18 Présentation du projet` | Présentation animée de tout le projet pour la classe (17/12) : `index.html` = site d'une page, DA site IKEA (molette ou ← → , F plein écran, N notes, clic sur une fonctionnalité = sa fiche), galerie des 6 faux produits et vidéo dans `medias/`, + PDF de secours. `python build.py` régénère tout ; le backlog est lu dans `16 Backlog/build.py`, le reste du contenu vient de la note de cadrage, du positionnement et de la proposition |
 | `Avancement.html` + `avancement.js` | Page d'avancement du projet et ses données |
 | `IKEA - Envoi livrables PFR` | Les livrables PFR envoyés le 23/11/2026 |
 
