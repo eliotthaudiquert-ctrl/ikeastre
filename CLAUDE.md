@@ -37,6 +37,8 @@ Loris, Tobias, Eliott (groupe « PFR IKÉASTRE » sur Teams). Projet académique
 | `12 Notre proposition` | Présentation simplifiée (V3, 9 slides) : 4 mises en place différenciantes pour les IKEA Compact (pièce projetée, prix chez toi, reprise immédiate, vélo cargo en 2 h), justifiées par l'achat additionnel en magasin. `python presentation.py` régénère le HTML et `Notre proposition IKEA.pdf` ; chaque chiffre est dans `SOURCES.md`. `Version 1 (6 slides)` et `Version 2 (9 slides)` = versions précédentes |
 | `13 Parties prenantes` | 17 parties prenantes du projet (acteur, attentes/enjeux, influence, intérêt, implication à prévoir), sources numérotées. Données dans `parties_prenantes.json`, `python build.py` régénère l'Excel, la page HTML et le PDF. Niveaux = estimation d'équipe |
 | `14 Objectifs et KPI` | Cours Cadrage stratégique & roadmap, séance 02 : tableau de 3 objectifs SMART (business, marketing, expérience utilisateur), un KPI principal + formule, départ, cible, échéance, source/fréquence, justification. `python build.py` régénère l'Excel et le PDF (données dans le script). Cibles = choix d'équipe |
+| `15 Note de cadrage` | Note de cadrage V1 (15/12) : PDF 3 p., sources dans `SOURCES-recherche.md`, choix dans `DECISIONS.md` |
+| `16 Backlog` | Cours Cadrage stratégique & roadmap, séance 04 : backlog fonctionnel initial (F01-F15, user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité). Données dans `build.py`, `python build.py` régénère Excel, HTML et PDF. Priorités = proposition à valider à trois |
 | `Avancement.html` + `avancement.js` | Page d'avancement du projet et ses données |
 | `IKEA - Envoi livrables PFR` | Les livrables PFR envoyés le 23/11/2026 |
 
