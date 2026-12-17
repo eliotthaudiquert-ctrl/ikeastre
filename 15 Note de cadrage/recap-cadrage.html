@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Récap avant la note de cadrage · IKÉASTRE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{--noir:#111;--gris:#484848;--doux:#767676;--filet:#dfdfdf;--fond:#f5f5f5;--bleu:#0058a3;--jaune:#ffda1a;--rouge:#c8102e;--vert:#0a8a00}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans',Arial,sans-serif;color:var(--noir);background:#e9e9e9;line-height:1.5;font-size:15px}
+.page{background:#fff;max-width:980px;margin:24px auto;padding:0 0 40px}
+.topbar{background:var(--noir);color:#fff;font-size:12px;padding:6px 32px;display:flex;justify-content:space-between}
+.topbar span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--jaune);margin-right:8px}
+header{padding:22px 32px 8px;display:flex;gap:22px;align-items:center}
+header img{height:30px}
+.crumbs{font-size:13px;color:var(--gris)}.crumbs b{color:var(--noir)}
+h1{font-size:34px;font-weight:800;letter-spacing:-.6px;padding:6px 32px 4px;line-height:1.15}
+.lead{padding:0 32px;color:var(--gris);max-width:820px}
+.leg{margin:14px 32px 0;display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px}
+.leg span{display:inline-flex;align-items:center;gap:6px}
+nav{margin:18px 32px 0;display:flex;flex-wrap:wrap;gap:6px}
+nav a{font-size:12.5px;font-weight:700;color:var(--bleu);text-decoration:none;background:var(--fond);padding:5px 10px;border-radius:999px}
+section{padding:26px 32px 0}
+h2{font-size:21px;font-weight:800;margin-bottom:10px;display:flex;align-items:baseline;gap:10px}
+h2 .n{background:var(--bleu);color:var(--jaune);font-size:13px;padding:2px 8px;border-radius:4px}
+h3{font-size:15px;font-weight:700;margin:14px 0 6px;color:var(--bleu)}
+p{margin:6px 0}
+ul{padding-left:20px}li{margin:4px 0}
+.box{background:var(--fond);border-radius:8px;padding:12px 16px;margin:10px 0}
+.new{border-left:4px solid var(--jaune);background:#fffbe0}
+.warn{border-left:4px solid var(--rouge);background:#fdeeee}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:3px;vertical-align:1px;margin-right:4px}
+.t-ok{background:#e2f3e0;color:var(--vert)}.t-new{background:var(--jaune);color:var(--noir)}.t-ver{background:#fdeeee;color:var(--rouge)}.t-equipe{background:#e8f0f8;color:var(--bleu)}
+.src{font-size:12px;color:var(--doux)}
+.src a{color:var(--bleu);word-break:break-all}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:var(--bleu);color:#fff;text-align:left;padding:7px 8px;font-weight:700}
+td{border-bottom:1px solid var(--filet);padding:7px 8px;vertical-align:top}
+td.m{text-align:right;white-space:nowrap;font-weight:700}
+tr.tot td{background:var(--jaune);font-weight:800}
+tr.sub td{background:var(--fond);font-weight:700}
+.q{counter-reset:q}
+.q li{list-style:none;position:relative;padding-left:30px;margin:8px 0}
+.q li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;background:var(--noir);color:#fff;font-size:12px;font-weight:700;width:21px;height:21px;border-radius:50%;text-align:center;line-height:21px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:600px){.tw table{min-width:560px}}
+footer{margin:34px 32px 0;padding-top:10px;border-top:1px solid var(--filet);font-size:12px;color:var(--doux)}
+@media (max-width:600px){header,h1,.lead,section,nav,.leg,footer{padding-left:16px;padding-right:16px;margin-left:0;margin-right:0}h1{font-size:26px}table{font-size:12px}td,th{padding:5px}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="topbar"><span>Projet académique indépendant, non affilié à IKEA</span><b>Brouillon de travail · 15/12/2026</b></div>
+<header><img src="../assets/ikea-logo.png" alt="Logo IKEA"><div class="crumbs">IKÉASTRE › <b>Récap avant la note de cadrage</b></div></header>
+<h1>Tout ce qu'on met en place.</h1>
+<p class="lead">Récap de nos réponses du 15/12, à relire avant d'écrire la note de cadrage (consigne « Cadrage stratégique &amp; roadmap », étape du 15/12). Les sources sont relevées aujourd'hui ; le détail est dans <code>SOURCES-recherche.md</code>. Rien n'est déposé ni partagé.</p>
+<div class="leg"><span><i class="tag t-ok">Sourcé</i> appuyé par une source</span><span><i class="tag t-equipe">Choix d'équipe</i> assumé, pas une donnée</span><span><i class="tag t-ver">À vérifier</i> hypothèse non prouvée</span><span><i class="tag t-new">Nouveau</i> ajouté aujourd'hui</span></div>
+<nav><a href="#vision">1 · Vision et besoin</a><a href="#obj">2 · Objectifs</a><a href="#traj">3 · Trajectoire</a><a href="#perim">4 · Périmètre</a><a href="#arb">5 · Arbitrages</a><a href="#hyp">6 · Hypothèses et risques</a><a href="#budget">7 · Budget</a><a href="#valider">À trancher</a></nav>
+
+<section id="vision">
+<h2><span class="n">1</span>Vision et besoin</h2>
+<div class="box">
+<p><b>Cible prioritaire :</b> les 18-25 ans qui s'installent pour la première fois (segment A « Premier chez-moi », persona Léa).</p>
+<p><b>Ambition :</b> devenir le réflexe des 18-25 ans à chaque emménagement.</p>
+<p><b>Expérience souhaitée :</b> se projeter chez soi et s'équiper simplement, sans voiture.</p>
+</div>
+<h3>Demande initiale <i class="tag t-new">Revue</i></h3>
+<p>Rapprocher IKEA de la Gen Z, pas seulement par l'humour : faire se rencontrer IKEA et les jeunes, avec des événements (DJ sets en magasin), un coffee shop coworking, des ateliers de personnalisation, et une communication décalée.</p>
+<h3>Problème rencontré <i class="tag t-ver">À vérifier en entretien</i></h3>
+<p>L'accès s'ajoute au prix : le budget est serré <i>et</i> IKEA est loin sans voiture.</p>
+<ul>
+<li><i class="tag t-ok">Sourcé</i> 29 % des 18-26 ans n'ont pas le permis (47 % des 18-19 ans), et 77 % des titulaires ont une voiture : environ 45 % sans voiture <span class="src">(notre calcul, Harris Interactive / Institut Montaigne, mars 2022)</span>.</li>
+<li><i class="tag t-ok">Sourcé</i> IKEA le dit lui-même : « Nous voulons servir les clients qui nous apprécient mais qui pensent qu'Ikea est trop loin » <span class="src">(J. Brodin, Reuters, 06/05/2019)</span> ; « Less and less of IKEA's younger consumers have a driving license » <span class="src">(P. Agnefjäll, CNBC, 10/12/2015)</span>.</li>
+<li><i class="tag t-ok">Sourcé</i> Le prix pèse aussi : « 50% des 17-28 ans ont récemment adopté la seconde-main » <span class="src">(Arthur D. Little / Ecomaison, 06/06/2023)</span>.</li>
+<li><i class="tag t-ver">À vérifier</i> Aucune enquête ne compare accès et prix pour les meubles chez les jeunes : c'est ce que les entretiens 2027 doivent trancher.</li>
+</ul>
+<h3>Besoin réel <i class="tag t-new">Complété</i></h3>
+<p>S'équiper vite, sans voiture, en étant sûr de son choix, <b>et s'inspirer grâce à IKEA</b>.</p>
+<p class="src">Le besoin revient souvent : la mobilité résidentielle culmine vers 25 ans (Insee Première n° 2073, 30/09/2025) ; « un jeune sur deux est déjà parti du domicile familial à 21 ans » et 4 sur 10 y reviennent au moins une fois (Insee Références, 12/02/2025).</p>
+</section>
+
+<section id="obj">
+<h2><span class="n">2</span>Objectifs SMART · cibles au 31/12/2031</h2>
+<div class="tw"><table>
+<tr><th>Objectif</th><th>KPI</th><th>Départ</th><th>Cible</th><th>Repère qui la justifie</th></tr>
+<tr><td><b>Business</b><br>Doubler les nouveaux clients 18-25 ans par Compact et par an</td><td>Nouveaux clients 18-25 ans par Compact et par an</td><td>À mesurer en 2027</td><td>×2 <i class="tag t-equipe">Choix d'équipe</i></td><td>Aucun repère public. À assumer comme une ambition : les visites IKEA du groupe n'ont progressé que de 1,3 % sur l'exercice 2025 <span class="src">(Ingka, rapport FY25)</span>.</td></tr>
+<tr><td><b>Marketing</b><br>1 nouveau client jeune sur 4 arrive par la campagne décalée</td><td>Part des nouveaux clients 18-25 ans ayant activé un code de campagne</td><td>0 (campagne inexistante)</td><td>25 %</td><td>« Près de 59 % des personnes âgées de 15 à 25 ans s'appuient sur les réseaux sociaux » pour acheter <span class="src">(OpinionWay / Orisha, 21/04/2026)</span>.</td></tr>
+<tr><td><b>Expérience</b><br>85 % de 18-25 ans satisfaits après leur passage</td><td>Part des notes 4 ou 5 sur 5 (questionnaire appli)</td><td>À mesurer en 2027</td><td>85 %</td><td>Médiane de satisfaction du commerce : 84,2 % <span class="src">(Survicate, 17/08/2026)</span>. Notre cible est juste au-dessus.</td></tr>
+<tr><td><b>Notoriété</b> <i class="tag t-new">Nouveau</i><br>La communication vient surtout des autres : les jeunes sur les réseaux</td><td>Part des contenus sur les IKEA Compact publiés par d'autres qu'IKEA (jeunes, créateurs, médias), relevée par écoute sociale</td><td>À mesurer en 2027</td><td>2 contenus sur 3 <i class="tag t-equipe">Proposition</i></td><td>Les 15-25 ans font plus confiance aux « avis d'utilisateurs (82 %) » qu'aux « influenceurs humains (62 %) » <span class="src">(OpinionWay / Orisha, 27/10/2026)</span>.</td></tr>
+</table></div>
+<p class="src">Jalons : mesure de départ fin 2027, bilan du pilote fin 2028, décision « go 2030 », cibles fin 2031.</p>
+</section>
+
+<section id="traj">
+<h2><span class="n">3</span>Trajectoire</h2>
+<div class="tw"><table>
+<tr><th>Quand</th><th>Quoi</th><th>Ce qui en sort</th></tr>
+<tr><td><b>2027</b></td><td>Entretiens et questionnaire (accès ou prix ?), test de l'humour, maquettes de la pièce projetée, partenaires ; mesure de la situation de départ dans les 3 Compact</td><td>Chiffres de départ des 4 KPI</td></tr>
+<tr><td><b>2028</b></td><td>Pilote de 6 mois dans les 3 Compact : Limoges, Le Mans (Ruaudin), Angers (Beaucouzé)</td><td>Bilan du pilote fin 2028</td></tr>
+<tr><td><b>2029-2030</b></td><td>On généralise dans les Compact existants ; la hausse mesurée décide du projet 2030</td><td>Go / no go</td></tr>
+<tr><td><b>2030-2031</b></td><td>Nouveaux Compact dans des villes étudiantes, chacun ouvert avec son atelier de personnalisation</td><td>Cibles atteintes fin 2031</td></tr>
+</table></div>
+<p class="src">IKEA vise « 10 additional locations over the coming three years » (Ingka, Choose France, 01/06/2026). Prochains Compact annoncés : Villefranche-sur-Saône (début 2027) et Fléville-devant-Nancy (printemps 2027).</p>
+</section>
+
+<section id="perim">
+<h2><span class="n">4</span>Périmètre</h2>
+<h3>Inclus dès le pilote 2028</h3>
+<ul>
+<li><b>Pièce projetée</b> au sol avec tes meubles (garder / remplacer) <b>+ prix chez toi</b>. Payée par IKEA.</li>
+<li><b>Reprise immédiate</b> des meubles IKEA, montant fixé après contrôle qualité. <span class="src">Existe déjà : « Nous les rachetons contre un bon d'achat » (ikea.com/fr, service de reprise).</span></li>
+<li><b>Coffee shop IKEA + coworking</b> <i class="tag t-new">Nouveau</i> : les étudiants travaillent sur des meubles d'exposition et peuvent repartir avec, à prix réduit. <span class="src">Précédents : Hej!Workshop, coworking d'Ingka Centres meublé par IKEA for Business (Stockholm 2022, San Francisco 2023, Paris Italie Deux 2024) ; l'« Espace seconde vie » d'IKEA France vend déjà « des modèles d'exposition » « à prix réduit » (ikea.com/fr).</span></li>
+<li><b>Événements</b> <i class="tag t-new">Nouveau</i> : DJ sets en magasin. <span class="src">Précédent : à la Paris Design Week 2025, IKEA a organisé un festival où « chaque jour, un duo chef/DJ donne le tempo » (Sortiraparis, 21/08/2025).</span></li>
+<li><b>Atelier de personnalisation</b> <i class="tag t-new">Nouveau</i>, avec un atelier différent pour chaque ouverture de Compact. <span class="src">Précédent proche : ateliers d'upcycling et de réparation au Learning Lab d'IKEA Greenwich. Aucun atelier de customisation chez IKEA France trouvé : c'est notre apport.</span></li>
+<li><b>Kit premier appart / coloc</b> et <b>avantage étudiant</b>.</li>
+<li><b>Campagne décalée</b> « À ta mesure, pas au prix du sur-mesure » : carrousel des faux produits, 5 posts sur X, contenus des jeunes.</li>
+<li><b>Venir sans voiture</b> : les 3 Compact sont desservis en bus ou en tram, mais leurs pages ne le disent pas. On affiche l'itinéraire.</li>
+<li><b>Ramener ses achats</b> : point relais pour les petits articles, location d'utilitaire pour les meubles.</li>
+</ul>
+<div class="box warn"><b>Vélo cargo abandonné.</b> Les 3 Compact sont en zone commerciale, à 6-8 km de la mairie (estimation OpenStreetMap), et IKEA France n'a aucun service de vélo cargo actif (seul précédent : Olvo à Paris Madeleine en 2019).<br>
+<b>Limites des remplaçants :</b> le point relais coûte 2 € pour les membres, 7 € sinon, mais ≤ 19 kg par article et &lt; 20 kg par commande (ikea.com/fr) : pas pour un meuble. La location d'utilitaire IKEA existe depuis 2018 (Renault Mobility, 32 magasins) ; les tarifs actuels (Trafic 15 €/h) ne viennent que d'un site tiers, et rien n'est confirmé dans les Compact.</div>
+<h3>Exclu</h3>
+<ul><li>Les grands IKEA de périphérie.</li><li>Refaire l'appli IKEA : on s'appuie sur Kreativ.</li></ul>
+<h3>Différé</h3>
+<p>Rien. Le pilote est chargé, et c'est assumé.</p>
+</section>
+
+<section id="arb">
+<h2><span class="n">5</span>Arbitrages</h2>
+<div class="tw"><table>
+<tr><th>Retenu</th><th>Écarté</th><th>Pourquoi</th></tr>
+<tr><td>Les IKEA Compact, desservis en bus ou en tram</td><td>Les grands IKEA de périphérie</td><td>Les Compact sont plus petits et desservis : Angers a un bus direct (E20) vers le campus de Belle-Beille et les gares, avec 86 passages le mercredi (horaires Irigo) ; Le Mans a un bus puis le tram T1 jusqu'à l'université.</td></tr>
+<tr><td>La pièce projetée en magasin</td><td>La réalité augmentée sur téléphone seule (Kreativ)</td><td>« 87% of users largely avoid AR features when furniture shopping » (Baymard, 15/05/2024) ; la projection se vit à taille réelle, en magasin, là où se fait l'achat additionnel.</td></tr>
+<tr><td>Un pilote dans les 3 Compact existants</td><td>Ouvrir directement de nouveaux Compact</td><td>On prouve avant d'investir : IKEA consacre 35 M€ à son plan France 2026-2030 (Ingka, 01/06/2026), et le pilote décide du « go 2030 ».</td></tr>
+</table></div>
+</section>
+
+<section id="hyp">
+<h2><span class="n">6</span>Hypothèses, contraintes et risques</h2>
+<h3>Hypothèses qu'on tient pour vérifiées, avec des sources qui les appuient</h3>
+<ul>
+<li><b>L'humour fait venir en magasin.</b>
+<ul>
+<li>IKEA France, « The Sleeping Spoils » (Buzzman), Clio de bronze 2026 : « sales increased by 26% » (chiffre de l'agence).</li>
+<li>Burger King France, « Confinement 2020 » (Buzzman), Grand Prix Effie 2021 : ventes passées de 5 points sous la moyenne du marché à 5 points au-dessus après la réouverture (The Media Leader, 07/12/2021). Ton décalé et solidaire plus qu'humour pur.</li>
+<li>Burger King États-Unis, « Whopper Detour » : « the highest number of store visits in four years » (B&amp;T, 20/06/2019).</li>
+<li>« 72% of people would choose a humorous brand over the competition » (Oracle, 2022, 12 000 personnes).</li>
+<li>Limite à citer : l'humour doit être lié à la marque pour marcher (Kantar, 15/08/2024).</li>
+</ul></li>
+<li><b>Voir sa pièce fait acheter plus.</b> DFS (ameublement, Royaume-Uni) : « 112% conversion lift » avec la 3D et la réalité augmentée (Vertebrae, 07/12/2020) ; « Two-thirds of consumers are less likely to return a product after using an augmented reality feature » (Snap / Publicis, 2022, échantillon incluant la France). Ces chiffres viennent de prestataires.</li>
+</ul>
+<h3>À vérifier</h3>
+<ul>
+<li>Le frein accès (voir partie 1).</li>
+<li>IKEA partage ses données (âge, premiers achats, tickets de caisse).</li>
+<li>L'achat additionnel en magasin. Source la plus récente en France : CSA, mars 2017, avec 33 % d'achats imprévus chez les visiteurs en magasin. Aucune étude 2020-2026 trouvée.</li>
+</ul>
+<h3>Contraintes et dépendances</h3>
+<ul>
+<li>Calendrier des ouvertures IKEA.</li>
+<li>Technique de projection.</li>
+<li>RGPD : scan du logement, âge, codes de campagne.</li>
+<li>Petite surface du Compact : 3 500 m² à Angers ; 2 000 ou 3 000 m² à Limoges selon les sources. Café, coworking, ateliers et projection se partagent la place.</li>
+</ul>
+<h3>Décisions déjà prises</h3>
+<ul><li>La projection est payée par IKEA.</li><li>Le montant de la reprise est fixé par un contrôle qualité.</li></ul>
+<h3>Question ouverte</h3>
+<p>Quelles villes étudiantes pour 2030 ?</p>
+<h3>Risques du pilote</h3>
+<p class="src">Chacun aura sa prévention et son responsable dans la note.</p>
+<ul>
+<li>Projection peu utilisée ou trop chère.</li>
+<li>Compact jugé trop loin malgré les transports.</li>
+<li>Données IKEA indisponibles.</li>
+<li>Humour mal reçu.</li>
+<li>Reprise mal estimée.</li>
+<li>Coworking qui occupe la place sans faire acheter.</li>
+<li>Événements bruyants ou hors cible.</li>
+</ul>
+</section>
+
+<section id="budget">
+<h2><span class="n">7</span>Budget proposé · à valider</h2>
+<p>Coûts unitaires sourcés. Les <b>quantités</b> sont des choix d'équipe. Montants hors taxes, sauf mention contraire.</p>
+<div class="tw"><table>
+<tr><th>Poste</th><th>Calcul</th><th>Source du coût unitaire</th><th style="text-align:right">Montant</th></tr>
+<tr class="sub"><td colspan="4">2027 · Études et mesure de départ</td></tr>
+<tr><td>Entretiens 18-25 ans</td><td>12 × 600 €</td><td>IntoTheMinds, 12/04/2026 (« 600€ par entretien B2C »)</td><td class="m">7 200 €</td></tr>
+<tr><td>Test de l'humour (focus groups)</td><td>2 × 5 000 €</td><td>IntoTheMinds (« 5000€ »)</td><td class="m">10 000 €</td></tr>
+<tr><td>Questionnaire accès ou prix</td><td>1 × 8 500 €</td><td>IntoTheMinds (« 8500€ »)</td><td class="m">8 500 €</td></tr>
+<tr><td>Test du prototype de projection</td><td>1 × 10 000 €</td><td>IntoTheMinds (« 10000€ »)</td><td class="m">10 000 €</td></tr>
+<tr class="sub"><td colspan="4">2028 · Pilote de 6 mois dans les 3 Compact</td></tr>
+<tr><td>Pièce projetée (sol interactif clé en main)</td><td>3 × (11 900 € + licence 1 020 €)</td><td>ActiveFloor, « 3,700 to 11,900 EUR (VAT excluded) » + licence (EyeClick, 06/2026). Pose et contenu : à chiffrer</td><td class="m">38 760 €</td></tr>
+<tr><td>Coffee shop coworking : équipement</td><td>3 × 20 000 à 50 000 €</td><td>Square, 28/10/2024 (équipements « entre 20 000 et 50 000 € ») ; mobilier = meubles d'expo IKEA</td><td class="m">60 000 à 150 000 €</td></tr>
+<tr><td>Baristas</td><td>3 × 6 mois × 1 867 € brut</td><td>SMIC au 01/06/2026, 1 867,02 € brut par mois (Éditions Tissot, 20/10/2026). Charges patronales non comprises</td><td class="m">33 606 €</td></tr>
+<tr><td>DJ sets</td><td>1 par mois et par Compact : 18 × 1 350 €</td><td>Funbooker, DJ pour 100 personnes, sono comprise, 1 350 € HT</td><td class="m">24 300 €</td></tr>
+<tr><td>Ateliers de personnalisation</td><td>1 par mois et par Compact : 18 × 2 000 €</td><td>Funbooker, atelier de personnalisation « à partir de 2 000 € », jusqu'à 60 personnes</td><td class="m">36 000 €</td></tr>
+<tr><td>Micro-influenceurs</td><td>15 × 3 000 €</td><td>Matriochka Influences via CB News, 07/09/2026 (prix médian « 3 000 euros », 10 000 à 49 999 abonnés)</td><td class="m">45 000 €</td></tr>
+<tr><td>Diffusion TikTok et Instagram</td><td>5 millions d'impressions × CPM de 8 €</td><td>Adintime, 17/06/2026 (CPM TikTok France « between 3 and 8 euros ») ; blog d'agence</td><td class="m">40 000 €</td></tr>
+<tr><td>Chef de projet</td><td>1 an</td><td>APEC, décembre 2025 (gestion de projet marketing, « 53 k€ » brut)</td><td class="m">53 000 €</td></tr>
+<tr><td>Reprise, location d'utilitaire, point relais</td><td>Services IKEA existants</td><td>Coût interne non publié</td><td class="m">à chiffrer</td></tr>
+<tr><td>Kit premier appart, avantage étudiant</td><td>Remise à définir</td><td>—</td><td class="m">à chiffrer</td></tr>
+<tr class="tot"><td colspan="3">Total études 2027 + pilote 2028 (hors lignes « à chiffrer »)</td><td class="m">366 366 à 456 366 €</td></tr>
+<tr class="sub"><td colspan="4">2030-2031 · Nouveaux Compact</td></tr>
+<tr><td>Ouverture des magasins</td><td>Financée par IKEA, hors budget du projet</td><td>Plan France : 35 M€ sur 2026-2030 (Ingka, 01/06/2026). Seul coût publié pour un magasin de ce format : 2 M€ pour le premier IKEA Shop de Roumanie (Forbes Romania, 03/12/2026)</td><td class="m">hors projet</td></tr>
+<tr><td>Notre dispositif dans chaque nouveau Compact</td><td>Projection, café coworking, atelier d'ouverture, événements</td><td>Mêmes coûts unitaires que le pilote</td><td class="m">environ 64 000 à 94 000 € par Compact pour 6 mois</td></tr>
+</table></div>
+<p class="src">Non trouvé : le budget publicitaire d'IKEA France, les loyers de Limoges, du Mans et d'Angers, le coût de pose d'une projection, la remise appliquée en Espace seconde vie, le coût interne de la reprise et les charges patronales. Le coût par Compact (environ 64 000 à 94 000 €, hors campagne et chef de projet) est notre calcul à partir des lignes du pilote.</p>
+</section>
+
+<section id="valider">
+<h2><span class="n">!</span>À trancher avant la rédaction</h2>
+<ol class="q">
+<li><b>Objectif notoriété</b> : KPI « part des contenus publiés par d'autres qu'IKEA » et cible de 2 sur 3 en 2031. On garde ?</li>
+<li><b>Budget</b> : les quantités te vont-elles (1 DJ set et 1 atelier par mois et par Compact, 15 micro-influenceurs, 5 millions d'impressions) ? Et le budget entre-t-il dans la note de cadrage, ou seulement dans le dossier PFR du cours de veille ?</li>
+<li><b>Humour</b> : on cite Burger King France « Confinement 2020 » et IKEA « Sleeping Spoils » comme preuves, en précisant que ce sont des chiffres d'agence ?</li>
+</ol>
+</section>
+
+<footer>IKÉASTRE · Loris · Tobias · Eliott · B3CPD Ynov · brouillon de travail, pas encore validé par l'équipe. Recherches web du 15/12/2026 faites avec l'IA (Claude), sources à relire.</footer>
+</div>
+</body>
+</html>

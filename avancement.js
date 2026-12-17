@@ -4,7 +4,7 @@
 // Liens : chemins relatifs depuis la racine du dépôt.
 
 window.AVANCEMENT = {
-  maj: "14/12/2026",
+  maj: "17/12/2026",
   par: "Eliott",
 
   prochaine: {
@@ -53,6 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
+    ["Note de cadrage (3 p., 4 objectifs SMART, trajectoire 2027-2031, budget, risques, 30 sources)", "15 Note de cadrage/Note de cadrage IKEA.pdf"],
     ["Tableau objectifs / KPI (3 objectifs SMART à 2030, séance 02 Cadrage stratégique)", "14 Objectifs et KPI/Objectifs et KPI IKEA.pdf"],
     ["Parties prenantes (17 acteurs, influence, intérêt, implication)", "13 Parties prenantes/Parties prenantes IKEA.pdf"],
     ["Dossier ciblage et positionnement (Loris)", "11 Ciblage et positionnement (Loris)/IKEASTRE_B3CPDM_Ciblage-Positionnement_2026-11-23.pdf"],
@@ -70,6 +71,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "17/12/2026", qui: "Eliott", quoi: "Note de cadrage (cours Cadrage stratégique & roadmap, étape du 15/12) ajoutée au dépôt dans 15 Note de cadrage : PDF de 3 pages, sources dans SOURCES-recherche.md, choix dans DECISIONS.md. À relire par Loris et Tobias." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Objectifs et KPI refaits (V2) sur le cap du brief : plus de 18-25 ans dans tous les IKEA Compact d'ici 2030 (jalon fin 2027). Business : nouveaux clients 18-25 ans par Compact ×2 ; marketing : 1 nouveau client jeune sur 4 venu par la campagne décalée « À ta mesure, pas au prix du sur-mesure » ; expérience : 85 % de 18-25 ans satisfaits. Actions : 4 mises en place, événements, kit premier appart / coloc, avantage étudiant. V1 (pilote 6 mois) rangée à part." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Nouveau dossier 14 Objectifs et KPI (cours Cadrage stratégique & roadmap, séance 02) : 3 objectifs SMART pour un Compact pilote de mars à août 2027. Business : panier moyen +15 % avec la pièce projetée ; marketing : 1 000 jeunes utilisateurs ; expérience : 90 % de livraisons vélo cargo dans le créneau de 2 h. Cibles à valider à trois." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Nouveau dossier 13 Parties prenantes : 17 acteurs (IKEA, clients, partenaires, concurrents, acteurs publics, projet école) avec attentes, influence, intérêt et implication à prévoir. Niveaux estimés par l'équipe, à revoir après les entretiens. Excel + PDF générés par build.py depuis parties_prenantes.json." },
