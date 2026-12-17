@@ -28,7 +28,14 @@ REFS = [
     ("O3", "Expérience : 85 % des 18-25 ans satisfaits", "Note, partie 02 (KPI : questionnaire dans l'appli)"),
     ("O4", "Notoriété : 2 contenus sur 3 publiés par d'autres qu'IKEA", "Note, parties 02 et 04 (système de viralité)"),
     ("C1", "Accord sur les données (RGPD) avant toute mesure", "Note, partie 06 + annexe (condition du commanditaire, 15/12)"),
+    ("US", "User story principale (Léa) : voir ses meubles dans sa pièce et s'équiper en une visite, en bus ou en tram", "Note, partie 01 (critère de réussite : F01, F02, F03, F04)"),
 ]
+# La user story principale n'est pas dans les refs des fonctionnalités : la note la relie à F01-F04
+US_PRINCIPALE = {"F01", "F02", "F03", "F04"}
+
+
+def relie(rid, f):
+    return f["id"] in US_PRINCIPALE if rid == "US" else rid in f["refs"]
 
 PRIO = {
     "Must": "Sans elle, le pilote ne prouve rien (KPI non mesurable), ou c'est une condition du commanditaire, ou le cœur de la proposition validée.",
@@ -246,7 +253,7 @@ def excel():
         w.cell(i, 2, txt).font = base
         w.cell(i, 3, ou).font = base
         for j, f in enumerate(F, 4):
-            if rid in f["refs"]:
+            if relie(rid, f):
                 c = w.cell(i, j, "●")
                 c.font = Font(name="Noto Sans", size=10, bold=True, color=BLEU)
                 c.alignment = Alignment(horizontal="center")
@@ -351,7 +358,7 @@ def page():
     wont = "".join(f"<tr><td><b>{e(a)}</b></td><td>{e(b)}</td></tr>" for a, b in WONT)
     trace_h = "".join(f"<th>{f['id']}</th>" for f in F)
     trace = "".join(f'<tr><td class="l"><b>{rid}</b> {e(txt)}</td>'
-                    + "".join(f'<td class="o">{"●" if rid in f["refs"] else ""}</td>' for f in F) + "</tr>"
+                    + "".join(f'<td class="o">{"●" if relie(rid, f) else ""}</td>' for f in F) + "</tr>"
                     for rid, txt, _ in REFS)
     hyp = "".join(f"<li><b>{e(t)} :</b> {e(d)}</li>" for t, d in HYPOTHESES)
     srcs = "<br>".join(f"<b>[{i}]</b> {lien(s)}" for i, s in enumerate(SOURCES, 1))
@@ -374,7 +381,7 @@ def page():
 <table><thead><tr><th style="width:34%">Fonctionnalité écartée</th><th>Raison</th></tr></thead><tbody>{wont}</tbody></table></div>
 <div><h2><span class="n">4</span>Hypothèses et informations manquantes</h2><ul class="h" style="columns:1">{hyp}</ul></div></section>
 <section><h2><span class="n">5</span>Traçabilité : besoins et objectifs de la note ↔ fonctionnalités</h2>
-<table class="trace"><thead><tr><th class="l">Besoin (B), objectif (O), condition (C)</th>{trace_h}</tr></thead><tbody>{trace}</tbody></table>
+<table class="trace"><thead><tr><th class="l">Besoin (B), objectif (O), condition (C), user story principale (US)</th>{trace_h}</tr></thead><tbody>{trace}</tbody></table>
 <p style="margin-top:3px;color:var(--doux)">Chaque besoin et chaque objectif est couvert par au moins une fonctionnalité ; chaque fonctionnalité renvoie à au moins un besoin ou objectif. Matrice à compléter en séance 05.</p></section>
 <div class="sources"><b>Sources</b><br>{srcs}</div>
 <div class="sign"><div><b>Équipe IKÉASTRE</b><br>Loris · Tobias · Eliott — B3 Chef de projet digital & IA, Ynov</div>
