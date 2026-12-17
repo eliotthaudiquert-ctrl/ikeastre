@@ -1,0 +1,86 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Répartition des tâches IKEA · IKÉASTRE</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#111;--gris:#484848;--doux:#767676;--filet:#dfdfdf;--fond:#f5f5f5;--bleu:#0058a3;--jaune:#ffda1a;--rouge:#c8102e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans',Arial,sans-serif;color:var(--noir);background:#e9e9e9;font-size:8.6px;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4 landscape;margin:8mm 9mm 9mm}
+.page{background:#fff;max-width:1180px;margin:20px auto;padding:0 0 18px}
+@media print{body{background:#fff}.page{margin:0;max-width:none}}
+.topbar{height:24px;background:var(--noir);color:#fff;font-size:9.5px;display:flex;align-items:center;justify-content:space-between;padding:0 18px}
+.topbar .ctr{display:flex;align-items:center;gap:7px}.topbar .ctr::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--jaune)}
+.nav{display:flex;align-items:center;gap:18px;padding:10px 18px 2px}
+.nav img{height:22px}.crumbs{font-size:10.5px;color:var(--gris)}.crumbs b{color:var(--noir)}
+.intro{padding:4px 18px 6px}
+.eyebrow{color:var(--bleu);font-weight:700;font-size:10.5px}
+h1{font-size:22px;font-weight:800;letter-spacing:-.4px;margin:2px 0 4px;line-height:1.15}
+.lead{font-size:10px;color:var(--gris);max-width:1050px}
+section{padding:9px 18px 0}
+h2{font-size:12.5px;font-weight:800;margin-bottom:5px;display:flex;align-items:center;gap:7px;break-after:avoid}
+h2 .n{background:var(--jaune);color:var(--noir);font-size:9px;padding:1px 6px;border-radius:3px}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:12px}
+.regles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.regle{border:1px solid var(--filet);border-radius:5px;padding:6px 8px}
+.regle b{display:block;font-size:9.5px;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;margin:2px 0}
+thead{display:table-header-group}
+tr{break-inside:avoid}
+th{background:var(--bleu);color:#fff;text-align:left;padding:4px 5px;font-weight:700;font-size:8.4px;vertical-align:bottom}
+td{border-bottom:1px solid var(--filet);padding:4px 5px;vertical-align:top}
+tr.f td{border-top:2px solid var(--noir)}
+td.id{font-weight:800;white-space:nowrap}
+td.nom{font-weight:700;color:var(--bleu);font-size:9px}
+td.nom small{display:block;color:var(--doux);font-weight:600;font-size:7.8px;margin-top:2px}
+.us{display:block;font-weight:700;color:var(--doux);font-size:7.6px}
+td.ca{background:var(--fond)}
+.p{display:inline-block;font-weight:800;font-size:8.2px;padding:1px 6px;border-radius:3px}
+.p.Must{background:var(--jaune)}.p.Should{background:#d6e6f5;color:var(--bleu)}.p.Could{background:#eee}.p.Wont{background:#f4d6d6;color:var(--rouge)}
+.ve{display:block;color:var(--doux);font-size:7.6px;margin-top:3px;white-space:nowrap}
+.manque{display:block;margin-top:3px;color:var(--rouge);font-size:7.8px}
+.manque::before{content:"À vérifier · ";font-weight:800}
+.trace td,.trace th{text-align:center;padding:3px 3px}
+.trace td.l,.trace th.l{text-align:left}
+.trace td.o{color:var(--bleu);font-weight:800}
+ul.h{padding-left:12px;columns:2;column-gap:18px}ul.h li{margin:1.5px 0;break-inside:avoid}
+ul.h b{color:var(--rouge)}
+.sources{padding:9px 18px 0;font-size:7.8px;color:var(--gris);line-height:1.45}
+.sources a{color:var(--bleu);text-decoration:none}
+.sign{margin:9px 18px 0;display:flex;justify-content:space-between;gap:12px;border-top:2px solid var(--noir);padding-top:6px;font-size:8.6px}
+.sign b{font-size:9.6px}
+
+body{font-size:9.4px}
+@page{size:A4 portrait;margin:9mm 10mm 10mm}
+.page{max-width:800px}
+.barre{display:flex;height:26px;border-radius:5px;overflow:hidden;margin:4px 0 2px}
+.barre div{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:10px;color:#fff}
+.barre .Loris{background:var(--bleu)}.barre .Eliott{background:#3a7dc2}.barre .Tobias{background:var(--jaune);color:var(--noir)}
+.rep{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.membre{border:1px solid var(--filet);border-radius:5px;padding:8px 10px;break-inside:avoid}
+.membre .tete{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--bleu);padding-bottom:4px;margin-bottom:4px}
+.membre .tete b{font-size:13px}.membre .pc{background:var(--jaune);font-weight:800;font-size:11px;padding:1px 7px;border-radius:3px}
+.membre .role{font-weight:700;color:var(--bleu);font-size:9px}
+.membre .detail{color:var(--doux);font-size:8.4px;margin:2px 0 5px}
+.membre ul{list-style:none}
+.membre li{padding:4px 0;border-bottom:1px dotted var(--filet);display:grid;grid-template-columns:28px 1fr auto;gap:4px;align-items:start}
+.membre li i{color:var(--doux);font-style:normal;white-space:nowrap}
+.membre li small{display:block;color:var(--doux);font-size:7.8px;margin-top:1px}
+.membre .bilan{margin-top:5px;font-size:8.6px;background:var(--fond);padding:4px 6px;border-radius:4px}
+td.c,th.c{text-align:center}
+</style></head><body><div class="page">
+<div class="topbar"><span><b>Projet IKÉASTRE</b> · B3CPD</span><span class="ctr">IKEA × génération Z</span><span>Cadrage stratégique & roadmap · 17/12/2026</span></div>
+<div class="nav"><img src="../assets/ikea-logo.png" alt="IKEA"><span class="crumbs">IKEA × Gen Z › Cadrage stratégique › <b>Répartition des tâches</b></span></div>
+<div class="intro"><div class="eyebrow">Répartition des tâches du backlog</div>
+<h1>Un tiers du travail chacun.</h1>
+<p class="lead">Les 15 fonctionnalités du backlog fonctionnel (dossier 16) réparties entre les trois membres de l'équipe. Mesure du travail : points d&#x27;effort par user story (effort faible = 1, moyen = 2, fort = 3 ; convention d&#x27;équipe). Règle : un tiers des points chacun, et la même part de priorités (2 Must, 2 Should, 1 Could), pour que personne n&#x27;ait que les tâches faciles ou que les tâches secondaires. Attribution selon les rôles du tableau de pilotage IKÉASTRE et les responsables de risques de la note de cadrage.</p></div>
+<section><h2><span class="n">1</span>Équilibre : 39 points d'effort, 3 parts égales</h2>
+<div class="barre"><div class="Loris" style="width:33.3333%">Loris · 13 pts</div><div class="Eliott" style="width:33.3333%">Eliott · 13 pts</div><div class="Tobias" style="width:33.3333%">Tobias · 13 pts</div></div>
+<table><thead><tr><th>Membre</th><th>Rôle</th><th class="c">Fonctionnalités</th><th class="c">User stories</th><th class="c">Points</th><th class="c">Part</th><th class="c">Must</th><th class="c">Should</th><th class="c">Could</th></tr></thead>
+<tbody><tr><td><b>Loris</b></td><td>PO</td><td class="c">5</td><td class="c">7</td><td class="c"><b>13</b></td><td class="c"><b>33,3 %</b></td><td class="c">2</td><td class="c">2</td><td class="c">1</td></tr><tr><td><b>Eliott</b></td><td>Études et données</td><td class="c">5</td><td class="c">7</td><td class="c"><b>13</b></td><td class="c"><b>33,3 %</b></td><td class="c">2</td><td class="c">2</td><td class="c">1</td></tr><tr><td><b>Tobias</b></td><td>Création et campagne</td><td class="c">5</td><td class="c">8</td><td class="c"><b>13</b></td><td class="c"><b>33,3 %</b></td><td class="c">2</td><td class="c">2</td><td class="c">1</td></tr><tr style="background:var(--jaune)"><td><b>Total</b></td><td></td><td class="c"><b>15</b></td><td class="c"><b>22</b></td><td class="c"><b>39</b></td><td class="c"><b>100 %</b></td><td class="c">6</td><td class="c">6</td><td class="c">3</td></tr></tbody></table>
+<p style="margin-top:3px;color:var(--doux)">Tobias a une user story de plus (8 contre 7), mais d'effort plus faible : la mesure retenue est le point d'effort, pas le nombre de stories.</p></section>
+<section><h2><span class="n">2</span>Qui fait quoi</h2><div class="rep"><div class="membre"><div class="tete"><b>Loris</b><span class="pc">33,3 %</span></div><p class="role">PO</p><p class="detail">Pilote le backlog. Porte les risques « accès » et « reprise » de la note de cadrage (partie 07).</p><ul><li><b>F02</b><span>Prix livré chez soi<small>1 user story · effort moyen · B1 · B3 · O1</small></span><span><span class="p Must">Must</span> <i>2 pt</i></span></li><li><b>F03</b><span>Venir sans voiture : itinéraire bus et tram<small>1 user story · effort faible · B2 · O1</small></span><span><span class="p Must">Must</span> <i>1 pt</i></span></li><li><b>F05</b><span>Reprise immédiate déduite du panier<small>2 user stories · effort fort · B3 · O1</small></span><span><span class="p Should">Should</span> <i>6 pt</i></span></li><li><b>F06</b><span>Kit premier appart / coloc<small>2 user stories · effort faible · B3 · B1 · O1</small></span><span><span class="p Should">Should</span> <i>2 pt</i></span></li><li><b>F07</b><span>Avantage étudiant<small>1 user story · effort moyen · B3 · O1</small></span><span><span class="p Could">Could</span> <i>2 pt</i></span></li></ul><p class="bilan"><b>13 points sur 39</b> · 5 fonctionnalités · 7 user stories · 2 Must, 2 Should, 1 Could</p></div><div class="membre"><div class="tete"><b>Eliott</b><span class="pc">33,3 %</span></div><p class="role">Études et données</p><p class="detail">Porte les risques « projection » et « données » de la note de cadrage (partie 07).</p><ul><li><b>F01</b><span>Pièce projetée au sol (garder / remplacer)<small>2 user stories · effort fort · B1 · O1 · O3</small></span><span><span class="p Must">Must</span> <i>6 pt</i></span></li><li><b>F04</b><span>Repartir sans voiture : point relais et location d&#x27;utilitaire<small>2 user stories · effort moyen · B2 · O3</small></span><span><span class="p Should">Should</span> <i>4 pt</i></span></li><li><b>F12</b><span>Consentement aux données (RGPD)<small>1 user story · effort faible · C1 · O1 · O2 · O3</small></span><span><span class="p Must">Must</span> <i>1 pt</i></span></li><li><b>F14</b><span>Repost des contenus des jeunes, avec leur accord<small>1 user story · effort faible · O4</small></span><span><span class="p Should">Should</span> <i>1 pt</i></span></li><li><b>F15</b><span>Faux produits à trouver en rayon<small>1 user story · effort faible · O4 · B4</small></span><span><span class="p Could">Could</span> <i>1 pt</i></span></li></ul><p class="bilan"><b>13 points sur 39</b> · 5 fonctionnalités · 7 user stories · 2 Must, 2 Should, 1 Could</p></div><div class="membre"><div class="tete"><b>Tobias</b><span class="pc">33,3 %</span></div><p class="role">Création et campagne</p><p class="detail">Porte les risques « humour », « coworking », « boucle de viralité » et « événements » de la note de cadrage (partie 07).</p><ul><li><b>F08</b><span>Coworking sur réservation, meubles d&#x27;exposition à vendre<small>2 user stories · effort moyen · B4 · O1 · O3</small></span><span><span class="p Should">Should</span> <i>4 pt</i></span></li><li><b>F09</b><span>Inscription aux DJ sets et aux ateliers de personnalisation<small>2 user stories · effort moyen · B4 · O4</small></span><span><span class="p Could">Could</span> <i>4 pt</i></span></li><li><b>F10</b><span>Code de campagne par canal, relevé en caisse<small>2 user stories · effort faible · O2 · O1</small></span><span><span class="p Must">Must</span> <i>2 pt</i></span></li><li><b>F11</b><span>Questionnaire de satisfaction dans l&#x27;appli<small>1 user story · effort faible · O3 · B2</small></span><span><span class="p Must">Must</span> <i>1 pt</i></span></li><li><b>F13</b><span>Récupérer la vidéo de son moment<small>1 user story · effort moyen · O4 · B4</small></span><span><span class="p Should">Should</span> <i>2 pt</i></span></li></ul><p class="bilan"><b>13 points sur 39</b> · 5 fonctionnalités · 8 user stories · 2 Must, 2 Should, 1 Could</p></div></div></section>
+<section><h2><span class="n">3</span>Règles de travail</h2>
+<ul style="padding-left:13px"><li>Le responsable conçoit la fonctionnalité, rédige sa spécification détaillée et la présente aux séances 05 et 06. Les deux autres la relisent avant validation.</li><li>Pour tomber pile sur un tiers, Eliott prend le repost (F14) et les faux produits (F15), plus proches du rôle de Tobias : les échanger casserait l&#x27;équilibre des points.</li>
+<li>Si le backlog change (fonctionnalité ajoutée, effort revu), on relance <b>build.py</b> : les points se recalculent et l'on rééquilibre pour revenir à un tiers chacun.</li></ul></section>
+<div class="sign"><div><b>Équipe IKÉASTRE</b><br>Loris · Tobias · Eliott — B3 Chef de projet digital & IA, Ynov</div>
+<div style="text-align:right">Version du 17/12/2026 · répartition proposée, à valider à trois<br>Concept académique indépendant, non affilié à IKEA. Usage de l'IA : calcul des points et mise en page faits avec Claude ; décisions par l'équipe.</div></div>
+</div></body></html>

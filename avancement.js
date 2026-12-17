@@ -53,7 +53,8 @@ window.AVANCEMENT = {
   ],
 
   documents: [
-    ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 22 user stories, répartition 1/3 chacun, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
+    ["Répartition des tâches du backlog (un tiers chacun : 13 points d'effort sur 39 par personne)", "17 Répartition des tâches/Répartition des tâches IKEA.pdf"],
+    ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 22 user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
     ["Note de cadrage (3 p., 4 objectifs SMART, trajectoire 2027-2031, budget, risques, 30 sources)", "15 Note de cadrage/Note de cadrage IKEA.pdf"],
     ["Tableau objectifs / KPI (3 objectifs SMART à 2030, séance 02 Cadrage stratégique)", "14 Objectifs et KPI/Objectifs et KPI IKEA.pdf"],
     ["Parties prenantes (17 acteurs, influence, intérêt, implication)", "13 Parties prenantes/Parties prenantes IKEA.pdf"],
@@ -72,6 +73,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "17/12/2026", qui: "Loris", quoi: "Répartition des tâches sortie du backlog et faite en document à part : 17 Répartition des tâches (PDF + Excel). Elle lit les fonctionnalités dans 16 Backlog/build.py et recalcule les points s'il change. Le backlog revient à sa version sans responsables." },
     { date: "17/12/2026", qui: "Loris", quoi: "Backlog : répartition des tâches ajoutée, un tiers chacun (13 points d'effort sur 39, 2 Must, 2 Should, 1 Could par personne). Loris : F02, F03, F05, F06, F07 ; Eliott : F01, F04, F12, F14, F15 ; Tobias : F08, F09, F10, F11, F13. Répartition selon les rôles du tableau de pilotage et les responsables de risques de la note, à valider à trois." },
     { date: "17/12/2026", qui: "Loris", quoi: "Backlog fonctionnel initial (cours Cadrage stratégique & roadmap, séance 04, partie 04 du dossier) dans 16 Backlog, à partir de la note de cadrage V1 : 15 fonctionnalités et 22 user stories avec critères d'acceptation (Étant donné que / Quand / Alors), critères d'accessibilité WCAG 2.2 / RGAA, priorités MoSCoW (6 Must, 6 Should, 3 Could, 5 Won't) justifiées, hypothèses et infos manquantes, matrice de traçabilité besoins ↔ fonctionnalités. Priorités à valider à trois ; base de la séance 05." },
     { date: "17/12/2026", qui: "Eliott", quoi: "Note de cadrage (cours Cadrage stratégique & roadmap, étape du 15/12) ajoutée au dépôt dans 15 Note de cadrage : PDF de 3 pages, sources dans SOURCES-recherche.md, choix dans DECISIONS.md. À relire par Loris et Tobias." },
