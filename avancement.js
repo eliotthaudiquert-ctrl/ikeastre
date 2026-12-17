@@ -53,7 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
-    ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 21 user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
+    ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 22 user stories, répartition 1/3 chacun, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
     ["Note de cadrage (3 p., 4 objectifs SMART, trajectoire 2027-2031, budget, risques, 30 sources)", "15 Note de cadrage/Note de cadrage IKEA.pdf"],
     ["Tableau objectifs / KPI (3 objectifs SMART à 2030, séance 02 Cadrage stratégique)", "14 Objectifs et KPI/Objectifs et KPI IKEA.pdf"],
     ["Parties prenantes (17 acteurs, influence, intérêt, implication)", "13 Parties prenantes/Parties prenantes IKEA.pdf"],
@@ -72,7 +72,8 @@ window.AVANCEMENT = {
   ],
 
   journal: [
-    { date: "17/12/2026", qui: "Loris", quoi: "Backlog fonctionnel initial (cours Cadrage stratégique & roadmap, séance 04, partie 04 du dossier) dans 16 Backlog, à partir de la note de cadrage V1 : 15 fonctionnalités et 21 user stories avec critères d'acceptation (Étant donné que / Quand / Alors), critères d'accessibilité WCAG 2.2 / RGAA, priorités MoSCoW (6 Must, 6 Should, 3 Could, 5 Won't) justifiées, hypothèses et infos manquantes, matrice de traçabilité besoins ↔ fonctionnalités. Priorités à valider à trois ; base de la séance 05." },
+    { date: "17/12/2026", qui: "Loris", quoi: "Backlog : répartition des tâches ajoutée, un tiers chacun (13 points d'effort sur 39, 2 Must, 2 Should, 1 Could par personne). Loris : F02, F03, F05, F06, F07 ; Eliott : F01, F04, F12, F14, F15 ; Tobias : F08, F09, F10, F11, F13. Répartition selon les rôles du tableau de pilotage et les responsables de risques de la note, à valider à trois." },
+    { date: "17/12/2026", qui: "Loris", quoi: "Backlog fonctionnel initial (cours Cadrage stratégique & roadmap, séance 04, partie 04 du dossier) dans 16 Backlog, à partir de la note de cadrage V1 : 15 fonctionnalités et 22 user stories avec critères d'acceptation (Étant donné que / Quand / Alors), critères d'accessibilité WCAG 2.2 / RGAA, priorités MoSCoW (6 Must, 6 Should, 3 Could, 5 Won't) justifiées, hypothèses et infos manquantes, matrice de traçabilité besoins ↔ fonctionnalités. Priorités à valider à trois ; base de la séance 05." },
     { date: "17/12/2026", qui: "Eliott", quoi: "Note de cadrage (cours Cadrage stratégique & roadmap, étape du 15/12) ajoutée au dépôt dans 15 Note de cadrage : PDF de 3 pages, sources dans SOURCES-recherche.md, choix dans DECISIONS.md. À relire par Loris et Tobias." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Objectifs et KPI refaits (V2) sur le cap du brief : plus de 18-25 ans dans tous les IKEA Compact d'ici 2030 (jalon fin 2027). Business : nouveaux clients 18-25 ans par Compact ×2 ; marketing : 1 nouveau client jeune sur 4 venu par la campagne décalée « À ta mesure, pas au prix du sur-mesure » ; expérience : 85 % de 18-25 ans satisfaits. Actions : 4 mises en place, événements, kit premier appart / coloc, avantage étudiant. V1 (pilote 6 mois) rangée à part." },
     { date: "14/12/2026", qui: "Eliott", quoi: "Nouveau dossier 14 Objectifs et KPI (cours Cadrage stratégique & roadmap, séance 02) : 3 objectifs SMART pour un Compact pilote de mars à août 2027. Business : panier moyen +15 % avec la pièce projetée ; marketing : 1 000 jeunes utilisateurs ; expérience : 90 % de livraisons vélo cargo dans le créneau de 2 h. Cibles à valider à trois." },
