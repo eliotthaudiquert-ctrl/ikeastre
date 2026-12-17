@@ -40,6 +40,7 @@ Loris, Tobias, Eliott (groupe « PFR IKÉASTRE » sur Teams). Projet académique
 | `15 Note de cadrage` | Note de cadrage V1 (15/12) : PDF 3 p., sources dans `SOURCES-recherche.md`, choix dans `DECISIONS.md` |
 | `16 Backlog` | Cours Cadrage stratégique & roadmap, séance 04 : backlog fonctionnel initial (F01-F15, user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité). Données dans `build.py`, `python build.py` régénère Excel, HTML et PDF. Priorités = proposition à valider à trois |
 | `17 Répartition des tâches` | Répartition des 15 fonctionnalités du backlog : un tiers chacun (points d'effort par user story, faible 1 / moyen 2 / fort 3 ; 2 Must, 2 Should, 1 Could par personne). `python build.py` lit `16 Backlog/build.py` et régénère Excel, HTML et PDF |
+| `18 Présentation backlog` | Slides pour présenter le backlog à la classe (17/12) : `index.html` = site d'une page (← → pour naviguer, F plein écran, N notes), + PDF de secours. `python build.py` les régénère depuis `16 Backlog/build.py` |
 | `Avancement.html` + `avancement.js` | Page d'avancement du projet et ses données |
 | `IKEA - Envoi livrables PFR` | Les livrables PFR envoyés le 23/11/2026 |
 
