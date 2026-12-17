@@ -53,7 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
-    ["Slides de présentation du backlog à la classe (15 slides, site : ouvrir index.html, flèches ← →)", "18 Présentation backlog/index.html"],
+    ["Présentation animée du backlog pour la classe (13 slides, site : ouvrir index.html, molette ou flèches, fiches cliquables)", "18 Présentation backlog/index.html"],
     ["Répartition des tâches du backlog (un tiers chacun : 13 points d'effort sur 39 par personne)", "17 Répartition des tâches/Répartition des tâches IKEA.pdf"],
     ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 22 user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
     ["Note de cadrage (3 p., 4 objectifs SMART, trajectoire 2027-2031, budget, risques, 30 sources)", "15 Note de cadrage/Note de cadrage IKEA.pdf"],
@@ -74,6 +74,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "17/12/2026", qui: "Loris", quoi: "18 Présentation backlog refaite en site animé, DA du site IKEA (cartes produit, boutons pilule) : défilement slide par slide, apparitions animées, compteurs, explorateur du backlog avec recherche et filtres MoSCoW, fiche latérale par fonctionnalité (user stories, critères, accessibilité), traçabilité interactive. Animations coupées si l'ordinateur demande moins de mouvement. Remplace la version précédente." },
     { date: "17/12/2026", qui: "Loris", quoi: "Slides de présentation du backlog à la classe dans 18 Présentation backlog : site d'une page (index.html, flèches ← →, F plein écran, N notes) + PDF de secours. Généré depuis 16 Backlog/build.py, donc à jour si le backlog change (relancer python build.py). Ajouté au site Vercel en /backlog au prochain déploiement." },
     { date: "17/12/2026", qui: "Loris", quoi: "Répartition des tâches sortie du backlog et faite en document à part : 17 Répartition des tâches (PDF + Excel). Elle lit les fonctionnalités dans 16 Backlog/build.py et recalcule les points s'il change. Le backlog revient à sa version sans responsables." },
     { date: "17/12/2026", qui: "Loris", quoi: "Backlog : répartition des tâches ajoutée, un tiers chacun (13 points d'effort sur 39, 2 Must, 2 Should, 1 Could par personne). Loris : F02, F03, F05, F06, F07 ; Eliott : F01, F04, F12, F14, F15 ; Tobias : F08, F09, F10, F11, F13. Répartition selon les rôles du tableau de pilotage et les responsables de risques de la note, à valider à trois." },
