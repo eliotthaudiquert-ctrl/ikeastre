@@ -53,6 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
+    ["Dossier final assemblé (35 p. : couverture, sommaire, synthèse de cadrage, parties 01 à 07 avec un intercalaire qui dit où est chaque élément attendu, annexes) : à relire à trois avant le dépôt du 19/01", "24 Dossier final/Dossier final IKÉASTRE.pdf"],
     ["Mémo du projet : tout IKÉASTRE en 5 minutes (pitch, chiffres clés, fonctionnalités, objectifs, planning, budget, risques, questions pièges, où on en est) : ouvrir dans le navigateur", "00 Mémo du projet/Mémo du projet.html"],
     ["Roadmap et rétroplanning (partie 07 : roadmap en 4 phases 2027-2031, jalons et livrables distingués, indicateurs reliés aux objectifs, rétroplanning type Gantt depuis la date cible du 15/12/2028, méthode hybride, critères de passage aux jalons, matrice RACI, fiches des 9 profils)", "23 Roadmap et rétroplanning/Roadmap et rétroplanning IKEA.pdf"],
     ["Écologie, inclusion, accessibilité, droits (partie 06, séance 06 : mesures et vérifications par enjeu, droits des contenus déjà produits, points de conformité)", "22 Écologie, inclusion et droits/Écologie, inclusion et droits IKEA.pdf"],
@@ -80,6 +81,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 24 Dossier final : un seul PDF qui suit le plan du dossier final (fiche d'évaluation du module). Pages écrites : synthèse de cadrage, partie 01 (contexte de la marque, vision, demande / problème / besoin), partie 02 (enjeux, publics, 4 objectifs SMART). Parties 03 à 07 et annexes = nos livrables tels quels. Parties prenantes : vélo cargo retiré (Olvo, mairies). À relire à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "F16 « obtenir de l'aide » (proposée par Tobias dans les matrices) ajoutée au backlog : user story, critères, Should. Backlog, répartition (F16 à Tobias, 15 points contre 13), matrices, présentation, note (23 user stories) et mémo mis à jour : backlog et traçabilité concordent." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 00 Mémo du projet : une page pour être à jour sur tout le projet (avec les questions pièges et quoi répondre). Tiré des livrables existants, rien de nouveau décidé." },
     { date: "18/12/2026", qui: "Tobias", quoi: "Cohérence entre 20 Matrices et 21 Faisabilité et risques : vélo cargo « Abandonner » dans les deux ; F04 « Maintenir » dans les deux ; repli du risque R3 remplacé par un questionnaire anonyme sans données IKEA (les codes de campagne et le questionnaire de l'appli dépendent du même accord), repris dans 15 Note de cadrage et 18 Présentation. À relire à trois." },

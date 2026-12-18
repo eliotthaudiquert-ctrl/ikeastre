@@ -1,6 +1,6 @@
 {
   "titre": "Parties prenantes du projet",
-  "sous_titre": "Les 4 mises en place pour faire venir les jeunes aux IKEA Compact : pièce projetée (garder / remplacer), prix chez toi, reprise immédiate, vélo cargo en 2 h.",
+  "sous_titre": "Les mises en place pour faire venir les jeunes aux IKEA Compact : pièce projetée (garder / remplacer), prix livré chez soi, reprise immédiate, venir et repartir sans voiture (vélo cargo retiré le 14/12).",
   "date": "14/12/2026",
   "note_niveaux": "Influence = capacité à faire réussir ou bloquer le projet. Intérêt = ce que le projet change pour eux. Les niveaux sont une estimation de l'équipe, pas une donnée mesurée : à revoir après les entretiens.",
   "acteurs": [
@@ -82,7 +82,7 @@
       "attentes": "Livre déjà des magasins IKEA de centre-ville en vélo cargo. Veut des volumes suffisants et un rayon de livraison réaliste.",
       "influence": "Moyenne",
       "interet": "Fort",
-      "implication": "Monter le pilote de livraison en 2 h avec lui : rayon, créneaux, prix fixe.",
+      "implication": "Plus concerné depuis le 14/12 : livraison en vélo cargo retirée (Compact à 6-8 km du centre, ajustement A1 du dossier 21). À recontacter seulement si le bilan 2028 rouvre la question.",
       "sources": ["neozone"]
     },
     {
@@ -124,10 +124,10 @@
     {
       "categorie": "Acteurs publics",
       "acteur": "Mairies et agglomérations",
-      "attentes": "Emploi local, attractivité, circulation et stationnement des vélos cargo.",
+      "attentes": "Emploi local, attractivité, desserte des zones commerciales en bus et en tram.",
       "influence": "Moyenne",
       "interet": "Moyen",
-      "implication": "Les rencontrer avant le pilote de vélo cargo (autorisations, zones de livraison). Mettre en avant les emplois créés.",
+      "implication": "Les rencontrer avant le pilote : lignes de bus et de tram vers les Compact (itinéraire F03). Mettre en avant les emplois créés.",
       "sources": ["angers"]
     },
     {
