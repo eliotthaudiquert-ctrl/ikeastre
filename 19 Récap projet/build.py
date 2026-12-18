@@ -30,7 +30,7 @@ MISES = [
     ("Pièce projetée au sol", "on scanne sa pièce chez soi, elle est projetée à taille réelle au Compact : on garde ou on remplace ses meubles."),
     ("Prix livré chez soi", "le coût complet à son adresse, avant de payer."),
     ("Reprise immédiate", "son ancien meuble IKEA estimé au comptoir et déduit du panier."),
-    ("Coffee shop + coworking", "sur des meubles d'exposition, revendus avec réduction."),
+    ("Coffee shop + coworking", "sur des meubles d'exposition, revendus avec réduction ; à Angers d'abord."),
     ("DJ sets et ateliers", "de personnalisation, un atelier différent à chaque ouverture."),
     ("Kit premier appart et avantage étudiant", "pour s'équiper en un seul achat."),
     ("Venir et repartir sans voiture", "itinéraire bus et tram, point relais, location d'utilitaire."),
@@ -143,7 +143,7 @@ def page():
 <section><p class="lab"><i>7</i>Nos objectifs au 31/12/2031</p><div class="objs">{objs}</div></section>
 
 <section><p class="lab"><i>8</i>La trajectoire : on prouve avant d'investir</p><div class="traj">{traj}</div>
-<p class="budget">Budget estimé pour les études 2027 et le pilote 2028 : <b>403 720 à 493 720 € HT</b>. Les ouvertures de 2030 sont financées par IKEA, qui prévoit déjà 10 Compact de plus en France.</p></section>
+<p class="budget">Budget estimé pour les études 2027 et le pilote 2028 : <b>292 552 à 322 552 € HT</b>. Les ouvertures de 2030 sont financées par IKEA, qui prévoit déjà 10 Compact de plus en France.</p></section>
 </main>
 
 <footer class="pied"><div><b>Équipe IKÉASTRE</b> · Loris Demeaux, Tobias Ringot, Eliott Haudiquert<br>B3 Chef de projet digital &amp; IA · Ynov · 17/12/2026</div>

@@ -64,3 +64,11 @@ Statut : note déposée sur le dépôt le 17/12/2026 avec l'accord d'Eliott, pou
 - Pose de chaque sol interactif : 417 € HT (Académie de Normandie, pose d'un vidéoprojecteur courte focale, 400 à 500 € TTC, tarifs de 2021).
 - Droits Sacem des DJ sets : 178 € par séance (grille 2025-2026 relayée par PlaySafe, à confirmer sur devis Sacem).
 - Total : 403 720 à 493 720 € HT. Restent à chiffrer avec IKEA : contenu projeté, reprise, kit, avantage étudiant.
+
+## Ajout du 18/12 (Eliott) : périmètre ajusté après l'analyse de faisabilité (dossier 21)
+- Choix d'Eliott : matrice de faisabilité sur 8 fonctionnalités clés, note de 1 à 3 par critère (technique, budget, délai, ressources, réglementaire), total sur 15 + verdict.
+- Ajustement 2 : café coworking dans 1 seul Compact pendant le pilote (Angers) ; Limoges et Le Mans différés au bilan 2028. Équipement 20 000 à 50 000 €, 1 barista (14 414 €).
+- Ajustement 3 : DJ sets et ateliers 1 par trimestre et par Compact (6 + 6 séances) : 21 170 € au lieu de 63 509 €.
+- (Ajustement 1 = vélo cargo retiré le 14/12.)
+- Budget : 292 552 à 322 552 € HT (au lieu de 403 720 à 493 720 €). « Différé » n'est plus « rien ».
+- Registre : 12 risques, dont 4 nouveaux (prototype pas prêt, budget dépassé, place, modération) ; responsables à confirmer à trois.

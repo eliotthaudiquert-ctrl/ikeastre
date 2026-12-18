@@ -81,7 +81,7 @@ MISES = [
     ("Pièce projetée au sol", "Ta pièce à taille réelle, avec tes meubles : tu gardes ou tu remplaces.", ["F01"]),
     ("Prix livré chez soi", "Le coût complet à ton adresse, avant de payer.", ["F02"]),
     ("Reprise immédiate", "Ton ancien meuble IKEA estimé au comptoir, déduit du panier.", ["F05"]),
-    ("Coffee shop + coworking", "Sur des meubles d'exposition, revendus avec réduction.", ["F08"]),
+    ("Coffee shop + coworking", "Sur des meubles d'exposition, revendus avec réduction. À Angers pendant le pilote.", ["F08"]),
     ("DJ sets et ateliers", "Un atelier de personnalisation différent à chaque ouverture.", ["F09"]),
     ("Kit premier appart et avantage étudiant", "S'équiper en un seul achat, à prix étudiant.", ["F06", "F07"]),
     ("Venir et repartir sans voiture", "Itinéraire bus et tram, point relais, location d'utilitaire.", ["F03", "F04"]),
@@ -130,14 +130,14 @@ TRAJECTOIRE = [
     ("2029-2030", "Généraliser", "Dans les Compact existants ; la hausse mesurée décide du projet 2030.", "Décision « go »"),
     ("2030-2031", "Ouvrir", "Nouveaux Compact en villes étudiantes, chacun avec son atelier d'ouverture.", "Cibles atteintes au 31/12/2031"),
 ]
-BUDGET = [  # (poste, min, max, détail) · recalculé le 18/12/2026 (coûts employeur Urssaf, pose, Sacem)
+BUDGET = [  # (poste, min, max, détail) · recalculé le 18/12/2026 (coûts employeur Urssaf, pose, Sacem), puis ajusté après la faisabilité (dossier 21)
     ("Campagne", 85000, 85000, "15 micro-influenceurs × 3 000 € + 5 M d'impressions"),
     ("Chef de projet", 76257, 76257, "1 an, coût employeur"),
-    ("DJ sets et ateliers", 63509, 63509, "1 de chaque par mois et par Compact, Sacem comprise"),
-    ("Coffee shop coworking", 60000, 150000, "équipement de 20 000 à 50 000 € par Compact"),
-    ("Baristas", 43243, 43243, "3 CDD de 6 mois au SMIC, coût employeur"),
     ("Pièce projetée", 40011, 40011, "3 sols interactifs + licence + pose"),
     ("Études 2027", 35700, 35700, "12 entretiens, 2 groupes tests, questionnaire, prototype"),
+    ("DJ sets et ateliers", 21170, 21170, "1 de chaque par trimestre et par Compact, Sacem comprise"),
+    ("Coffee shop coworking", 20000, 50000, "équipement de 20 000 à 50 000 €, à Angers seulement"),
+    ("Baristas", 14414, 14414, "1 CDD de 6 mois au SMIC (Angers), coût employeur"),
 ]
 A_VERIFIER = [
     "Le frein « accès » pèse autant que le prix : aucune étude ne compare les deux pour les meubles. Les entretiens 2027 trancheront.",
@@ -318,7 +318,7 @@ def sections():
                  titre("07", "Notre proposition", "Au Compact, on vient se projeter, s'équiper, travailler et se retrouver.")
                  + f'<div class="tuiles">{tuiles}</div>',
                  notes="Les codes F renvoient au backlog : un clic ouvre la fonctionnalité.",
-                 sources="note de cadrage V1, partie 03 (périmètre du pilote 2028, tout inclus, rien de différé)."))
+                 sources="note de cadrage V1, partie 03 (périmètre du pilote 2028, ajusté après l'analyse de faisabilité, dossier 21)."))
 
     # 08 Pièce projetée
     etapes = [("Chez toi", "Tu scannes ta pièce avec IKEA Kreativ, meubles compris."),
@@ -382,7 +382,7 @@ def sections():
                      f'<div class="arb r"{d(250 + 160 * k)}><div class="arb-oui"><small>Retenu</small><h4>{e(a)}</h4></div><span class="vs">vs</span>'
                      f'<div class="arb-non"><small>Écarté</small><h4>{e(b)}</h4></div><p>{e(c)}</p></div>' for k, (a, b, c) in enumerate(ARBITRAGES)) + "</div>"
                  + f'<div class="exclu r"{d(800)}><b>Exclu du périmètre</b>' + "".join(f'<span><s>{e(a)}</s> {e(b)}</span>' for a, b in EXCLU) + "</div>"
-                 + f'<p class="note r"{d(950)}>Différé : rien. Pilote chargé assumé, toutes les actions testées ensemble en 2028 ; le bilan dira lesquelles généraliser.</p>'))
+                 + f'<p class="note r"{d(950)}>Différé après la faisabilité : le coworking à Limoges et au Mans, les DJ sets et ateliers mensuels. Repris si le bilan 2028 le justifie.</p>'))
 
     # 14 Backlog : vue d'ensemble
     barre = "".join(f'<div class="seg {p}" style="--f:{len(PAR_PRIO[p])};--d:{600 + 150 * k}ms"><b>{len(PAR_PRIO[p])}</b>{p}</div>' for k, p in enumerate(PRIOS))
@@ -444,7 +444,7 @@ def sections():
     s.append(sec("trajectoire", "Trajectoire et budget",
                  titre("18", "Trajectoire 2027-2031", "On prouve avant d'investir.")
                  + f'<div class="tl"><div class="tl-ligne" aria-hidden="true"></div>{tl}</div>'
-                 + f'<div class="budget"><div class="bud-tete r"{d(1000)}><small>Budget prévisionnel HT · études 2027 + pilote 2028</small><b>403 720 à 493 720 €</b>'
+                 + f'<div class="budget"><div class="bud-tete r"{d(1000)}><small>Budget prévisionnel HT · études 2027 + pilote 2028</small><b>292 552 à 322 552 €</b>'
                    '<p>Reprise, kit et avantage étudiant à chiffrer avec IKEA. Ouvertures 2030 financées par IKEA.</p></div>'
                  + f'<div class="bud-l">{bud}</div></div>',
                  "tj", sources="note de cadrage V1, partie 08 et budget (sources [23] à [30] de la note)."))
