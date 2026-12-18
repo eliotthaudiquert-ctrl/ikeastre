@@ -1,12 +1,12 @@
 """Matrice complète + matrice de traçabilité (cours Cadrage stratégique & roadmap, séance 05).
 
-Base : le backlog (16 Backlog/build.py, F01-F15) et la note de cadrage (15 Note de cadrage).
+Base : le backlog (16 Backlog/build.py, F01-F16) et la note de cadrage (15 Note de cadrage).
 Matrice complète : chaque fonctionnalité, rangée par domaine (parcours client, compte client, relation client),
 avec sa priorité, les dimensions à vérifier (technique, organisation, budget, délai, réglementaire),
 le point principal à vérifier et une conclusion. Aucune valeur chiffrée : ce sont des points à vérifier.
 Matrice de traçabilité : Besoin → Objectif → Fonctionnalité → Critère de vérification.
 Usage : python build.py  →  « Matrices IKEA.xlsx » + matrices.html + « Matrices IKEA.pdf »
-F16 (obtenir de l'aide) = ajout proposé le 17/12 par Tobias, absent du backlog : à valider à trois.
+F16 (obtenir de l'aide) = proposée le 17/12 par Tobias, ajoutée au backlog le 18/12.
 """
 import html
 import platform
@@ -48,7 +48,7 @@ DOMAINES = [
     ]),
     ("Relation client", "Aide, reprise, événements, contenus", [
         ("F16", "Obtenir de l'aide : conseiller dans l'appli et en magasin", "Should", [O],
-         "Qui répond, sur quels canaux et à quelles heures ; services d'aide IKEA existants à recenser. Ajout proposé, absent du backlog.", "Adapter (à valider à trois)"),
+         "Qui répond, sur quels canaux et à quelles heures ; services d'aide IKEA existants à recenser. Ajoutée au backlog le 18/12.", "Adapter (canaux et horaires à définir)"),
         ("F05", "Reprise immédiate déduite du panier", "Should", [T, O, B],
          "Grille de rachat IKEA existante, contrôle qualité en caisse et stockage des meubles repris.", "Adapter (grille existante)"),
         ("F13", "Récupérer la vidéo de son moment", "Should", [T, R],
@@ -77,7 +77,7 @@ TRACE = [
          "La page de chaque Compact donne les lignes depuis la gare et le campus ; la question « accès » du questionnaire (F11) baisse comme frein entre 2027 et le bilan 2028."),
     ]),
     ("Obtenir de l'aide", "Être aidé pour choisir, mesurer et monter", "B1 · B2", [
-        ("O3", "F16 Conseiller dans l'appli et en magasin (ajout proposé)",
+        ("O3", "F16 Conseiller dans l'appli et en magasin",
          "Une demande d'aide reçoit une réponse aux heures annoncées ; la note « aide reçue » du questionnaire (F11) est suivie chaque mois."),
         ("O3", "F04 Point relais et location d'utilitaire",
          "Un jeune sans voiture trouve dans l'appli une solution pour ramener un gros meuble (relais ou utilitaire) avant de payer."),
@@ -276,7 +276,7 @@ td.o{{font-weight:800;white-space:nowrap}}
 {''.join(tr)}
 </table>
 <div class="leg">{leg}</div>
-<p class="note">Cibles des objectifs : note de cadrage, partie 02 (échéance 31/12/2031). F16 « obtenir de l'aide » est un ajout proposé le 17/12, absent du backlog : à valider à trois.</p>
+<p class="note">Cibles des objectifs : note de cadrage, partie 02 (échéance 31/12/2031). F16 « obtenir de l'aide », proposée le 17/12, est dans le backlog depuis le 18/12.</p>
 </section>
 <div class="sign"><div><b>Équipe IKÉASTRE</b><br>Loris · Tobias · Eliott — B3 Chef de projet digital &amp; IA, Ynov</div>
 <div style="text-align:right">Version du 18/12/2026 (périmètre ajusté, dossier 21) · à valider à trois<br>Concept académique indépendant, non affilié à IKEA. Usage de l'IA : mise en forme faite avec Claude à partir du backlog et de la note de cadrage ; décisions et relecture par l'équipe.</div></div>

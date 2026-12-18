@@ -26,7 +26,7 @@ EQUIPE = [
 QUI = {
     "F02": "Loris", "F03": "Loris", "F05": "Loris", "F06": "Loris", "F07": "Loris",
     "F01": "Eliott", "F04": "Eliott", "F12": "Eliott", "F14": "Eliott", "F15": "Eliott",
-    "F08": "Tobias", "F09": "Tobias", "F10": "Tobias", "F11": "Tobias", "F13": "Tobias",
+    "F08": "Tobias", "F09": "Tobias", "F10": "Tobias", "F11": "Tobias", "F13": "Tobias", "F16": "Tobias",
 }
 
 REGLE = ("Mesure du travail : points d'effort par user story (effort faible = 1, moyen = 2, fort = 3 ; convention d'équipe). "
@@ -37,7 +37,7 @@ ROLE_RESP = ("Le responsable conçoit la fonctionnalité, rédige sa spécificat
              "Les deux autres la relisent avant validation.")
 
 COMPROMIS = ("Pour tomber pile sur un tiers, Eliott prend le repost (F14) et les faux produits (F15), plus proches du rôle de Tobias : "
-             "les échanger casserait l'équilibre des points.")
+             "les échanger casserait l'équilibre des points. F16, ajoutée le 18/12, revient à Tobias qui l'a proposée (+2 points).")
 
 
 def pts(f):
@@ -165,9 +165,9 @@ def page():
 <div class="topbar"><span><b>Projet IKÉASTRE</b> · B3CPD</span><span class="ctr">IKEA × génération Z</span><span>Cadrage stratégique & roadmap · 17/12/2026</span></div>
 <div class="nav"><img src="../assets/ikea-logo.png" alt="IKEA"><span class="crumbs">IKEA × Gen Z › Cadrage stratégique › <b>Répartition des tâches</b></span></div>
 <div class="intro"><div class="eyebrow">Répartition des tâches du backlog</div>
-<h1>Un tiers du travail chacun.</h1>
+<h1>Un tiers du travail chacun, à 2 points près.</h1>
 <p class="lead">Les {len(B.F)} fonctionnalités du backlog fonctionnel (dossier 16) réparties entre les trois membres de l'équipe. {e(REGLE)}</p></div>
-<section><h2><span class="n">1</span>Équilibre : {total} points d'effort, 3 parts égales</h2>
+<section><h2><span class="n">1</span>Équilibre : {total} points d'effort, 3 parts proches</h2>
 <div class="barre">{barre}</div>
 <table><thead><tr><th>Membre</th><th>Rôle</th><th class="c">Fonctionnalités</th><th class="c">User stories</th><th class="c">Points</th><th class="c">Part</th><th class="c">Must</th><th class="c">Should</th><th class="c">Could</th></tr></thead>
 <tbody>{lignes}</tbody></table>

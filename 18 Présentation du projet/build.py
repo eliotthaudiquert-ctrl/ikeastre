@@ -402,7 +402,7 @@ def sections():
     puces = ['<button class="chip-f on" data-f="tous" aria-pressed="true">Tout <span>15</span></button>'] + [
         f'<button class="chip-f" data-f="{p}" aria-pressed="false">{p} <span>{len(PAR_PRIO[p])}</span></button>' for p in PRIOS]
     s.append(sec("explorer", "Explorer le backlog",
-                 titre("15", "Le backlog", "15 fonctionnalités : cliquez pour ouvrir la fiche.")
+                 titre("15", "Le backlog", "16 fonctionnalités : cliquez pour ouvrir la fiche.")
                  + f'<div class="outils r"{d(200)}><label class="recherche">{SVG["loupe"]}<input type="search" id="q" placeholder="Rechercher : projection, vélo, B2, O3…" aria-label="Rechercher dans le backlog"></label>'
                  f'<div class="chips" role="group" aria-label="Filtrer par priorité">{"".join(puces)}</div></div>'
                  + '<div class="cards">' + "".join(carte(f, k) for k, f in enumerate(B.F)) + '</div><p class="vide" id="vide" hidden>Aucune fonctionnalité ne correspond.</p>',

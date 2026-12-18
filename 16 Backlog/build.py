@@ -150,6 +150,12 @@ F = [
          a11y="Perceptible : l'étiquette est lisible (texte en contraste d'au moins 4,5:1) et la page liée donne une alternative textuelle à chaque image (WCAG 1.4.3, 1.1.1).",
          why="Un des 4 moments filmables et lien avec la campagne décalée (carrousel des faux produits). Could : utile à la notoriété, pas indispensable à la preuve chiffrée de 2028.",
          manque="Humour à tester en groupes tests en 2027 (risque « l'humour est mal reçu »)."),
+    dict(id="F16", nom="Obtenir de l'aide : conseiller dans l'appli et en magasin", refs="B1 · B2 · O3", prio="Should", valeur="Moyenne", effort="Moyen",
+         us=[("En tant que jeune qui prépare son emménagement, je veux poser une question à un conseiller depuis l'appli ou au Compact afin d'être aidé pour choisir, mesurer ou monter mes meubles.",
+              "Étant donné que j'envoie une question depuis la page du Compact dans l'appli, quand je la valide, alors je vois les heures où un conseiller répond et je reçois la réponse dans l'appli ; au Compact, le point d'aide est indiqué sur le plan du magasin.")],
+         a11y="Compréhensible : le champ de question a une étiquette visible et les erreurs sont décrites en texte (WCAG 3.3.1, 3.3.2). Robuste : l'arrivée d'une réponse est annoncée aux lecteurs d'écran (WCAG 4.1.3). Utilisable : tout se fait au clavier (WCAG 2.1.1).",
+         why="Proposée par Tobias le 17/12 (matrices), ajoutée le 18/12. Besoin « être aidé pour choisir, mesurer et monter » (B1, B2), KPI expérience (O3). Should : le pilote peut démarrer sans.",
+         manque="Qui répond, sur quels canaux, à quelles heures ; services d'aide IKEA existants à recenser."),
 ]
 
 WONT = [
@@ -279,8 +285,8 @@ def excel():
 CSS = """
 :root{--noir:#111;--gris:#484848;--doux:#767676;--filet:#dfdfdf;--fond:#f5f5f5;--bleu:#0058a3;--jaune:#ffda1a;--rouge:#c8102e}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Noto Sans',Arial,sans-serif;color:var(--noir);background:#e9e9e9;font-size:8.6px;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-@page{size:A4 landscape;margin:8mm 9mm 9mm}
+body{font-family:'Noto Sans',Arial,sans-serif;color:var(--noir);background:#e9e9e9;font-size:8.5px;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4 landscape;margin:6mm 9mm 5mm}
 .page{background:#fff;max-width:1180px;margin:20px auto;padding:0 0 18px}
 @media print{body{background:#fff}.page{margin:0;max-width:none}}
 .topbar{height:24px;background:var(--noir);color:#fff;font-size:9.5px;display:flex;align-items:center;justify-content:space-between;padding:0 18px}
@@ -321,7 +327,7 @@ ul.h{padding-left:12px;columns:2;column-gap:18px}ul.h li{margin:1.5px 0;break-in
 ul.h b{color:var(--rouge)}
 .sources{padding:9px 18px 0;font-size:7.8px;color:var(--gris);line-height:1.45}
 .sources a{color:var(--bleu);text-decoration:none}
-.sign{margin:9px 18px 0;display:flex;justify-content:space-between;gap:12px;border-top:2px solid var(--noir);padding-top:6px;font-size:8.6px}
+.sign{margin:4px 18px 0;display:flex;justify-content:space-between;gap:12px;border-top:2px solid var(--noir);padding-top:6px;font-size:8.6px}
 .sign b{font-size:9.6px}
 """
 
@@ -368,7 +374,7 @@ def page():
 <div class="topbar"><span><b>Projet IKÉASTRE</b> · B3CPD</span><span class="ctr">IKEA × génération Z · Brand Experience 2030</span><span>Cadrage stratégique & roadmap · séance 04 · 17/12/2026</span></div>
 <div class="nav"><img src="../assets/ikea-logo.png" alt="IKEA"><span class="crumbs">IKEA × Gen Z › Cadrage stratégique › <b>Backlog fonctionnel</b></span></div>
 <div class="intro"><div class="eyebrow">Partie 04 · Spécifications fonctionnelles</div>
-<h1>15 fonctionnalités pour faire des IKEA Compact le réflexe des 18-25 ans.</h1>
+<h1>16 fonctionnalités pour faire des IKEA Compact le réflexe des 18-25 ans.</h1>
 <p class="lead">{e(INTRO)}</p></div>
 <section><h2><span class="n">1</span>Méthode de priorisation : MoSCoW, départagée par valeur / effort</h2>
 <div class="regles">{regles}</div>
@@ -385,7 +391,7 @@ def page():
 <p style="margin-top:3px;color:var(--doux)">Chaque besoin et chaque objectif est couvert par au moins une fonctionnalité ; chaque fonctionnalité renvoie à au moins un besoin ou objectif. Matrice à compléter en séance 05.</p></section>
 <div class="sources"><b>Sources</b><br>{srcs}</div>
 <div class="sign"><div><b>Équipe IKÉASTRE</b><br>Loris · Tobias · Eliott — B3 Chef de projet digital & IA, Ynov</div>
-<div style="text-align:right">Version du 17/12/2026 · priorités proposées, à valider à trois<br>Concept académique indépendant, non affilié à IKEA. Usage de l'IA : rédaction et mise en page faites avec Claude à partir de la note de cadrage ; décisions et relecture par l'équipe.</div></div>
+<div style="text-align:right">Version du 18/12/2026 (F16 ajoutée) · priorités proposées, à valider à trois<br>Concept académique indépendant, non affilié à IKEA. Usage de l'IA : rédaction et mise en page faites avec Claude à partir de la note de cadrage ; décisions et relecture par l'équipe.</div></div>
 </div></body></html>"""
 
 

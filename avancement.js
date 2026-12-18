@@ -59,8 +59,8 @@ window.AVANCEMENT = {
     ["Faisabilité et risques (partie 05, format de la séance 06 : 5 dimensions et méthode d'estimation, matrice de 8 fonctionnalités, registre de 12 risques et 4 opportunités, 3 ajustements de périmètre)", "21 Faisabilité et risques/Faisabilité et risques IKEA.pdf"],
     ["Récap du projet en une page, pour l'expliquer simplement (vision, problématique, mises en place, campagne, objectifs)", "19 Récap projet/Récap projet IKEA.pdf"],
     ["Présentation animée de tout le projet pour la classe (20 sections, backlog cliquable, 6 visuels de campagne, vidéo) : ouvrir index.html", "18 Présentation du projet/index.html"],
-    ["Répartition des tâches du backlog (un tiers chacun : 13 points d'effort sur 39 par personne)", "17 Répartition des tâches/Répartition des tâches IKEA.pdf"],
-    ["Backlog fonctionnel initial (séance 04 Cadrage : 15 fonctionnalités, 22 user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
+    ["Répartition des tâches du backlog (13 points d'effort pour Loris et Eliott, 15 pour Tobias avec F16, sur 41)", "17 Répartition des tâches/Répartition des tâches IKEA.pdf"],
+    ["Backlog fonctionnel initial (séance 04 Cadrage : 16 fonctionnalités, 23 user stories, critères d'acceptation et d'accessibilité, MoSCoW, traçabilité)", "16 Backlog/Backlog IKEA.pdf"],
     ["Matrice complète et matrice de traçabilité (séance 05 : dimensions à vérifier, conclusions, Besoin → Objectif → Fonctionnalité → Critère de vérification)", "20 Matrices/Matrices IKEA.pdf"],
     ["Note de cadrage (3 p., périmètre ajusté le 18/12, user story principale, 4 objectifs SMART, trajectoire 2027-2031, budget, risques, 30 sources)", "15 Note de cadrage/Note de cadrage IKEA.pdf"],
     ["Tableau objectifs / KPI (3 objectifs SMART à 2030, séance 02 Cadrage stratégique)", "14 Objectifs et KPI/Objectifs et KPI IKEA.pdf"],
@@ -80,6 +80,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "18/12/2026", qui: "Eliott", quoi: "F16 « obtenir de l'aide » (proposée par Tobias dans les matrices) ajoutée au backlog : user story, critères, Should. Backlog, répartition (F16 à Tobias, 15 points contre 13), matrices, présentation, note (23 user stories) et mémo mis à jour : backlog et traçabilité concordent." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 00 Mémo du projet : une page pour être à jour sur tout le projet (avec les questions pièges et quoi répondre). Tiré des livrables existants, rien de nouveau décidé." },
     { date: "18/12/2026", qui: "Tobias", quoi: "Cohérence entre 20 Matrices et 21 Faisabilité et risques : vélo cargo « Abandonner » dans les deux ; F04 « Maintenir » dans les deux ; repli du risque R3 remplacé par un questionnaire anonyme sans données IKEA (les codes de campagne et le questionnaire de l'appli dépendent du même accord), repris dans 15 Note de cadrage et 18 Présentation. À relire à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 23 Roadmap et rétroplanning (partie 07, en avance sur la séance 07 du 18/01) : méthode hybride (jalons fixes, sprints de 2 semaines), date cible = bilan du pilote le 15/12/2028, pilote de juin à novembre 2028, chef de projet recruté pour 2028 (la direction marketing pilote les études 2027), RACI et fiches sur les rôles du projet. Dates et durées = choix d'équipe, à valider à trois." },
