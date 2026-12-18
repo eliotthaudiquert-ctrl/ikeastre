@@ -5,7 +5,7 @@
 
 window.AVANCEMENT = {
   maj: "18/12/2026",
-  par: "Eliott",
+  par: "Tobias",
 
   prochaine: {
     titre: "Dossier final PFR Bloc 1 (10 à 12 pages)",
@@ -79,6 +79,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "18/12/2026", qui: "Tobias", quoi: "Cohérence entre 20 Matrices et 21 Faisabilité et risques : vélo cargo « Abandonner » dans les deux ; F04 « Maintenir » dans les deux ; repli du risque R3 remplacé par un questionnaire anonyme sans données IKEA (les codes de campagne et le questionnaire de l'appli dépendent du même accord), repris dans 15 Note de cadrage et 18 Présentation. À relire à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 23 Roadmap et rétroplanning (partie 07, en avance sur la séance 07 du 18/01) : méthode hybride (jalons fixes, sprints de 2 semaines), date cible = bilan du pilote le 15/12/2028, pilote de juin à novembre 2028, chef de projet recruté pour 2028 (la direction marketing pilote les études 2027), RACI et fiches sur les rôles du projet. Dates et durées = choix d'équipe, à valider à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Séance 06 (support S06 de Moodle) : 21 Faisabilité et risques remis au format du cours (matrice avec une phrase ou « à vérifier » par case + pastille 1-3, conclusions maintenir / adapter / tester ; registre « À cause de…, il se peut que…, ce qui entraînerait… » avec rôle responsable + suivi équipe, signal d'alerte, état, 4 opportunités ; ajustements avec valeur préservée et risque accepté). Nouveau 22 Écologie, inclusion et droits (partie 06). Backlog (F08, F09) et matrices mis à jour pour le périmètre ajusté, comme le demande le cours. À valider à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "21 Faisabilité et risques (partie 05 du dossier final) : faisabilité technique, budgétaire, temporelle et ressources ; matrice de faisabilité de 8 fonctionnalités clés (note de 1 à 3 par critère, total sur 15, verdict) ; registre de 12 risques (probabilité × impact, prévention, repli, responsable, signal d'alerte) ; 3 ajustements de périmètre : vélo cargo retiré (14/12), café coworking à Angers seulement, DJ sets et ateliers 1 par trimestre. Budget du pilote ramené à 292 552 à 322 552 € HT ; note de cadrage, récap du cadrage, présentation (18) et récap projet (19) mis à jour. Notes et responsables à valider à trois. python build.py régénère Excel, HTML et PDF." },

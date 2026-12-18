@@ -117,7 +117,7 @@ EXCLU = [("Grands IKEA de périphérie", "on se concentre sur le format qui vise
 RISQUES = [
     ("La pièce projetée est peu utilisée ou trop chère", "Test du prototype en 2027, suivi du taux d'usage, repli sur Kreativ", "Eliott"),
     ("Le Compact reste jugé trop loin, même desservi", "Itinéraire bus et tram dans l'appli et sur la page du magasin", "Loris"),
-    ("IKEA ne partage pas ses données", "Accord sur les données dès 2027 ; secours : codes de campagne, questionnaire", "Eliott"),
+    ("IKEA ne partage pas ses données", "Accord sur les données dès 2027 ; secours : questionnaire anonyme, sans données IKEA", "Eliott"),
     ("L'humour est mal reçu", "Deux groupes tests en 2027, humour lié à la marque, relecture avant publication", "Tobias"),
     ("La reprise est mal estimée", "Contrôle qualité en caisse avec la grille de rachat IKEA", "Loris"),
     ("Le coworking occupe la place sans faire acheter", "Places sur réservation (IKEA Family), suivi des ventes d'exposition", "Tobias"),

@@ -170,7 +170,7 @@ RISQ = [
      "Chef de projet", "Eliott", "Part des acheteurs 18-25 ans ayant utilisé la projection (mensuel)"),
     ("R3", "d'un accord sur les données qui reste à négocier", "l'accord soit signé tard ou pas du tout",
      "ce qui empêcherait de mesurer le départ des 4 KPI", "F12 F10 F11", 2, 3, "Éviter",
-     "Aucune mesure sans accord ; négociation dès début 2027. Repli : codes de campagne et questionnaire.",
+     "Aucune mesure sans accord ; négociation dès début 2027. Repli : questionnaire anonyme de l'institut d'études, sans données IKEA.",
      "Direction marketing IKEA, avec le DPO", "Eliott", "Pas d'accord signé au 31/03/2027"),
     ("R4", "de l'absence de récompense pour poster", "les jeunes publient peu sur les Compact",
      "ce qui ferait manquer l'objectif notoriété (O4)", "F13 F14 F09", 2, 3, "Réduire",

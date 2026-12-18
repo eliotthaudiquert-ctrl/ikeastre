@@ -28,7 +28,7 @@ DOMAINES = [
         ("F03", "Venir sans voiture : itinéraire bus et tram", "Must", [O],
          "Qui met à jour la page de chaque Compact quand les horaires changent.", "Maintenir"),
         ("F04", "Repartir sans voiture : point relais, utilitaire", "Should", [O, B],
-         "Services déjà proposés dans les 3 Compact et points relais partenaires à recenser.", "Adapter (partir de l'existant)"),
+         "Services déjà proposés dans les 3 Compact et points relais partenaires à recenser.", "Maintenir (services existants)"),
         ("F06", "Kit premier appart / coloc", "Should", [O],
          "Composition et prix du kit à définir avec IKEA.", "Maintenir"),
         ("F15", "Faux produits à trouver en rayon", "Could", [O, B],
@@ -60,7 +60,7 @@ DOMAINES = [
     ]),
 ]
 WONT = [("—", "Livraison en vélo cargo en 2 h", "Won't", [],
-         "Retirée le 14/12 : Compact à 6-8 km de la mairie, aucun service IKEA France actif.", "Différer (hors périmètre actuel)")]
+         "Retirée le 14/12 : Compact à 6-8 km de la mairie, aucun service IKEA France actif.", "Abandonner (ajustement A1, dossier 21)")]
 
 # Traçabilité : besoin (verbe, point de vue du jeune), puis lignes (objectif, fonctionnalité, critère de vérification)
 TRACE = [
@@ -121,7 +121,7 @@ OBJ = [("O1", "Business : ×2 nouveaux clients 18-25 ans par Compact et par an")
        ("O3", "Expérience : 85 % des 18-25 ans satisfaits"),
        ("O4", "Notoriété : 2 contenus sur 3 publiés par d'autres qu'IKEA")]
 
-CONCL = {"Tester": "#fff3b0", "Maintenir": "#d6e6f5", "Adapter": "#e8f0f8", "Différer": "#f4d6d6"}
+CONCL = {"Tester": "#fff3b0", "Maintenir": "#d6e6f5", "Adapter": "#e8f0f8", "Différer": "#ffe2c2", "Abandonner": "#f4d6d6"}
 
 
 def couleur(c):
@@ -263,7 +263,7 @@ td.o{{font-weight:800;white-space:nowrap}}
 <thead><tr><th style="width:22%">Fonctionnalité</th><th style="width:6%">Priorité</th>{''.join(f'<th class="d" style="width:6.2%">{d}</th>' for d in DIMS)}<th>Point principal à vérifier</th><th style="width:14%">Conclusion</th></tr></thead>
 {''.join(rows)}
 </table>
-<p class="note"><b>Tester</b> : à prouver en 2027 ou pendant le pilote avant de s'engager · <b>Maintenir</b> : gardé tel quel · <b>Adapter</b> : gardé, en s'appuyant sur l'existant ou des règles à définir · <b>Différer</b> : pas dans ce lot. Priorités = proposition du backlog, à valider à trois.</p>
+<p class="note"><b>Tester</b> : à prouver en 2027 ou pendant le pilote avant de s'engager · <b>Maintenir</b> : gardé tel quel · <b>Adapter</b> : gardé, en s'appuyant sur l'existant ou des règles à définir · <b>Différer</b> : pas dans ce lot · <b>Abandonner</b> : retiré du projet. Priorités = proposition du backlog, à valider à trois.</p>
 </section>
 
 <div class="pb"></div>
