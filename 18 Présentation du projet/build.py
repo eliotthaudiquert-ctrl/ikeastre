@@ -130,14 +130,14 @@ TRAJECTOIRE = [
     ("2029-2030", "Généraliser", "Dans les Compact existants ; la hausse mesurée décide du projet 2030.", "Décision « go »"),
     ("2030-2031", "Ouvrir", "Nouveaux Compact en villes étudiantes, chacun avec son atelier d'ouverture.", "Cibles atteintes au 31/12/2031"),
 ]
-BUDGET = [  # (poste, min, max, détail)
+BUDGET = [  # (poste, min, max, détail) · recalculé le 18/12/2026 (coûts employeur Urssaf, pose, Sacem)
     ("Campagne", 85000, 85000, "15 micro-influenceurs × 3 000 € + 5 M d'impressions"),
+    ("Chef de projet", 76257, 76257, "1 an, coût employeur"),
+    ("DJ sets et ateliers", 63509, 63509, "1 de chaque par mois et par Compact, Sacem comprise"),
     ("Coffee shop coworking", 60000, 150000, "équipement de 20 000 à 50 000 € par Compact"),
-    ("DJ sets et ateliers", 60300, 60300, "1 de chaque par mois et par Compact"),
-    ("Chef de projet", 53000, 53000, "1 an"),
-    ("Pièce projetée", 38760, 38760, "3 sols interactifs + licence ; pose à chiffrer"),
+    ("Baristas", 43243, 43243, "3 CDD de 6 mois au SMIC, coût employeur"),
+    ("Pièce projetée", 40011, 40011, "3 sols interactifs + licence + pose"),
     ("Études 2027", 35700, 35700, "12 entretiens, 2 groupes tests, questionnaire, prototype"),
-    ("Baristas", 33606, 33606, "3 postes × 6 mois au SMIC ; charges en plus"),
 ]
 A_VERIFIER = [
     "Le frein « accès » pèse autant que le prix : aucune étude ne compare les deux pour les meubles. Les entretiens 2027 trancheront.",
@@ -444,7 +444,7 @@ def sections():
     s.append(sec("trajectoire", "Trajectoire et budget",
                  titre("18", "Trajectoire 2027-2031", "On prouve avant d'investir.")
                  + f'<div class="tl"><div class="tl-ligne" aria-hidden="true"></div>{tl}</div>'
-                 + f'<div class="budget"><div class="bud-tete r"{d(1000)}><small>Budget prévisionnel HT · études 2027 + pilote 2028</small><b>366 366 à 456 366 €</b>'
+                 + f'<div class="budget"><div class="bud-tete r"{d(1000)}><small>Budget prévisionnel HT · études 2027 + pilote 2028</small><b>403 720 à 493 720 €</b>'
                    '<p>Reprise, kit et avantage étudiant à chiffrer avec IKEA. Ouvertures 2030 financées par IKEA.</p></div>'
                  + f'<div class="bud-l">{bud}</div></div>',
                  "tj", sources="note de cadrage V1, partie 08 et budget (sources [23] à [30] de la note)."))

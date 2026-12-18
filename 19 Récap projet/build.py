@@ -143,7 +143,7 @@ def page():
 <section><p class="lab"><i>7</i>Nos objectifs au 31/12/2031</p><div class="objs">{objs}</div></section>
 
 <section><p class="lab"><i>8</i>La trajectoire : on prouve avant d'investir</p><div class="traj">{traj}</div>
-<p class="budget">Budget estimé pour les études 2027 et le pilote 2028 : <b>366 366 à 456 366 € HT</b>. Les ouvertures de 2030 sont financées par IKEA, qui prévoit déjà 10 Compact de plus en France.</p></section>
+<p class="budget">Budget estimé pour les études 2027 et le pilote 2028 : <b>403 720 à 493 720 € HT</b>. Les ouvertures de 2030 sont financées par IKEA, qui prévoit déjà 10 Compact de plus en France.</p></section>
 </main>
 
 <footer class="pied"><div><b>Équipe IKÉASTRE</b> · Loris Demeaux, Tobias Ringot, Eliott Haudiquert<br>B3 Chef de projet digital &amp; IA · Ynov · 17/12/2026</div>

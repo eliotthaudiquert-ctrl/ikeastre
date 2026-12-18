@@ -4,7 +4,7 @@
 // Liens : chemins relatifs depuis la racine du dépôt.
 
 window.AVANCEMENT = {
-  maj: "17/12/2026",
+  maj: "18/12/2026",
   par: "Loris",
 
   prochaine: {
@@ -76,6 +76,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "18/12/2026", qui: "Eliott", quoi: "Budget recalculé avec les vrais coûts : 403 720 à 493 720 € HT au lieu de 366 366 à 456 366 €. Baristas en CDD et chef de projet au coût employeur (simulateur Urssaf : 43 243 € et 76 257 €), pose des 3 sols (1 251 €), droits Sacem des DJ sets (3 209 €). Coût par nouveau Compact : 69 000 à 99 000 €. Mis à jour dans 15 Note de cadrage (note + récap, sources [32] à [34]), 18 Présentation et 19 Récap. À valider à trois." },
     { date: "17/12/2026", qui: "Tobias", quoi: "20 Matrices (séance 05) : matrice complète (16 fonctionnalités par domaine parcours client / compte client / relation client, priorité, dimensions technique, organisation, budget, délai, réglementaire, point principal à vérifier, conclusion) et matrice de traçabilité Besoin → Objectif → Fonctionnalité → Critère de vérification (dont « Connaître » et « Obtenir de l'aide »). F16 « obtenir de l'aide » = ajout proposé, absent du backlog : à valider à trois. python build.py régénère Excel, HTML et PDF." },
     { date: "17/12/2026", qui: "Tobias", quoi: "15 Note de cadrage : ajout de la user story principale (persona Léa) dans la partie 01, sous le besoin réel, avec son critère de réussite relié au backlog (F01 à F04) ; PDF régénéré. À valider à trois." },
     { date: "17/12/2026", qui: "Loris", quoi: "19 Récap projet : PDF d'une page pour expliquer le projet à la prof (vision, problématique, ce qu'on a compris, cible, positionnement et promesse, les 7 mises en place du pilote 2028, campagne, 4 objectifs, trajectoire et budget). Sans backlog. Repris de la note de cadrage et du positionnement." },

@@ -58,3 +58,9 @@ Statut : note déposée sur le dépôt le 17/12/2026 avec l'accord d'Eliott, pou
 
 ## Ajout du 17/12 (Tobias)
 - User story principale (partie 01, sous le besoin réel) : « En tant que jeune de 18 à 25 ans qui s'installe pour la première fois, sans voiture et avec un budget serré, je veux voir mes futurs meubles dans ma pièce et m'équiper au Compact en une seule visite, en venant en bus ou en tram, afin d'emménager vite, sûre de mes choix et sans dépasser mon budget. » Critère de réussite relié au backlog : F01, F02, F03, F04 ; déclinée en 22 user stories (dossier 16).
+
+## Ajout du 18/12 (Eliott) : budget recalculé avec les vrais coûts
+- Baristas en CDD de 6 mois et chef de projet en CDI au coût employeur, calculé avec le simulateur Urssaf (mon-entreprise.urssaf.fr, entreprise de plus de 250 salariés) : 2 402,40 € et 6 354,74 € par mois.
+- Pose de chaque sol interactif : 417 € HT (Académie de Normandie, pose d'un vidéoprojecteur courte focale, 400 à 500 € TTC, tarifs de 2021).
+- Droits Sacem des DJ sets : 178 € par séance (grille 2025-2026 relayée par PlaySafe, à confirmer sur devis Sacem).
+- Total : 403 720 à 493 720 € HT. Restent à chiffrer avec IKEA : contenu projeté, reprise, kit, avantage étudiant.
