@@ -36,3 +36,8 @@ desktop.ini
 .vercel
 .env*
 site/
+
+# Supports de cours Ynov des sessions 2 à 5, briefs PFR et rattrapage : gardés en local (dépôt public, ~100 Mo)
+01 Consignes et cours/Session [2-5]*VEILLE STRATEGIQUE*.pdf
+01 Consignes et cours/V2 PFR B3*.pdf
+01 Consignes et cours/Devoir rattrapage*.pdf

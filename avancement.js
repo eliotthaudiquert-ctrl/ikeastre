@@ -5,11 +5,11 @@
 
 window.AVANCEMENT = {
   maj: "18/12/2026",
-  par: "Tobias",
+  par: "Eliott",
 
   prochaine: {
-    titre: "Dossier final PFR Bloc 1 (10 à 12 pages)",
-    detail: "Notre proposition V3 est validée à trois et la brique digitale 2030 est choisie : la pièce projetée au sol (scan IKEA Kreativ). Il reste la synthèse décisionnelle, le business model, le budget en 2 scénarios, puis l'assemblage du dossier.",
+    titre: "Relire et déposer le dossier Veille stratégique & viabilité (Moodle, dimanche 20/12 à 18 h)",
+    detail: "Dossier de 12 pages + annexe prêt dans 26 Veille stratégique et viabilité. Loris et Tobias : relire avant dimanche midi. Eliott le dépose sur Moodle au nom des trois.",
     qui: "Eliott"
   },
 
@@ -19,10 +19,10 @@ window.AVANCEMENT = {
     etapes: [
       { session: "Session 1", titre: "Veille stratégique", detail: "Grille des 8 champs : 17 informations sourcées sur les magasins compacts, angle MARKET. Plus les 5 dimensions, les réponses aux 5 questions MARKET et le plan de veille continue.", etat: "fait",
         liens: [["PDF", "09 Veille stratégique/Veille stratégique IKEA compacts.pdf"], ["Excel", "09 Veille stratégique/Veille stratégique IKEA compacts.xlsx"], ["Grille du cours", "09 Veille stratégique/Grille de veille (modèle du cours).xlsx"], ["Présentation", "09 Veille stratégique/Présentation veille Session 1.pdf"]] },
-      { session: "Session 2", titre: "Synthèse décisionnelle", qui: "Eliott", detail: "Hiérarchiser les tendances et en tirer les décisions.", etat: "à faire" },
-      { session: "Sessions 3-4", titre: "Business model", qui: "Eliott", detail: "Comment le projet crée de la valeur.", etat: "à faire" },
-      { session: "Session 5", titre: "Budget et arbitrages", qui: "Eliott", detail: "Deux scénarios chiffrés, choix justifiés.", etat: "à faire" },
-      { session: "Session 6", titre: "Recommandations et dossier final", qui: "Eliott", detail: "Assembler le dossier de 10 à 12 pages.", etat: "à faire" }
+      { session: "Session 2", titre: "Synthèse décisionnelle", qui: "Eliott", detail: "16 évolutions dans la matrice impact / probabilité : 10 retenues, 4 à surveiller, 2 écartées, chacune justifiée.", etat: "fait", liens: [["Dossier, p. 5-6", "26 Veille stratégique et viabilité/Veille stratégique et viabilité IKEA.pdf"]] },
+      { session: "Sessions 3-4", titre: "Business model", qui: "Eliott", detail: "Business Model Canvas en 9 blocs, 4 hypothèses critiques, 3 dépendances ou fragilités, scénarios alternatifs, ajustement.", etat: "fait", liens: [["Dossier, p. 7-8", "26 Veille stratégique et viabilité/Veille stratégique et viabilité IKEA.pdf"]] },
+      { session: "Session 5", titre: "Budget et arbitrages", qui: "Eliott", detail: "Minimal viable = pilote ajusté (292 552 à 322 552 € HT), ambitieux = périmètre complet (403 720 à 493 720 € HT), par phase et par livrable, jours-homme, marge de 5 % ; arbitrages en 4 temps.", etat: "fait", liens: [["Dossier, p. 9-11", "26 Veille stratégique et viabilité/Veille stratégique et viabilité IKEA.pdf"]] },
+      { session: "Session 6", titre: "Recommandations et dossier final", qui: "Eliott", detail: "Dossier de 12 pages + annexe des sources, à relire à trois puis déposer sur Moodle le 20/12 avant 18 h.", etat: "en cours", liens: [["PDF", "26 Veille stratégique et viabilité/Veille stratégique et viabilité IKEA.pdf"]] }
     ]
   },
 
@@ -53,6 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
+    ["Dossier PFR Veille stratégique, viabilité & choix stratégiques (Bloc 1, phase 4 : veille, synthèse décisionnelle, business model, budget en 2 scénarios, arbitrages, recommandations ; dépôt Moodle le 20/12/2026)", "26 Veille stratégique et viabilité/Veille stratégique et viabilité IKEA.pdf"],
     ["Fiches de contribution (Loris, Tobias, Eliott : premier jet tiré du dépôt, chacun complète la sienne) et préparation des épreuves du 19/01 (5 méthodes EF1-EF5 + 3 décisions rédigées sur les 5 axes)", "25 Dépôt et épreuves du 19-01/Préparation des épreuves du 19-01.pdf"],
     ["Dossier final assemblé (35 p. : couverture, sommaire, synthèse de cadrage, parties 01 à 07 avec un intercalaire qui dit où est chaque élément attendu, annexes) : à relire à trois avant le dépôt du 19/01", "24 Dossier final/Dossier final IKÉASTRE.pdf"],
     ["Mémo du projet : tout IKÉASTRE en 5 minutes (pitch, chiffres clés, fonctionnalités, objectifs, planning, budget, risques, questions pièges, où on en est) : ouvrir dans le navigateur", "00 Mémo du projet/Mémo du projet.html"],
@@ -82,6 +83,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 26 Veille stratégique et viabilité : dossier PFR du cours de veille (12 pages + annexe), sessions 2 à 6 faites. Veille de la session 1 reprise telle quelle ; synthèse décisionnelle (16 évolutions) ; Business Model Canvas ; budget minimal viable = pilote ajusté, ambitieux = périmètre complet (choix d'Eliott), mêmes chiffres que la note de cadrage + marge de 5 % ; arbitrages ; recommandations. Supports des sessions 2 à 5 et briefs PFR ajoutés dans 01 Consignes et cours. À relire à trois avant le dépôt de dimanche 18 h." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 25 Dépôt et épreuves du 19-01 : une fiche de contribution par membre (faits tirés de l'historique GitHub ; Loris et Tobias : compléter les cases jaunes, dont l'usage de l'IA, dans build.py) et une fiche de révision (questionnaire EF1-EF5 + justification écrite : café à Angers, vélo cargo, pilote de 6 mois)." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 24 Dossier final : un seul PDF qui suit le plan du dossier final (fiche d'évaluation du module). Pages écrites : synthèse de cadrage, partie 01 (contexte de la marque, vision, demande / problème / besoin), partie 02 (enjeux, publics, 4 objectifs SMART). Parties 03 à 07 et annexes = nos livrables tels quels. Parties prenantes : vélo cargo retiré (Olvo, mairies). À relire à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "F16 « obtenir de l'aide » (proposée par Tobias dans les matrices) ajoutée au backlog : user story, critères, Should. Backlog, répartition (F16 à Tobias, 15 points contre 13), matrices, présentation, note (23 user stories) et mémo mis à jour : backlog et traçabilité concordent." },

@@ -3,7 +3,7 @@
 Ce fichier est lu par le Claude de chaque membre de l'équipe. Il sert de mémoire commune : **c'est la source de vérité sur l'état du projet**.
 
 ## Cours en cours
-Veille stratégique, business model & arbitrages budgétaires (B3, 2026-27) : dossier PFR Bloc 1 de 10 à 12 pages, en PDF et en groupe (veille, synthèse décisionnelle, business model, budget en 2 scénarios « minimal viable » et « ambitieux », arbitrages, recommandations). Session 1 faite (voir `09 Veille stratégique`).
+Veille stratégique, business model & arbitrages budgétaires (B3, 2026-27) : dossier PFR Bloc 1 de 10 à 12 pages, en PDF et en groupe (veille, synthèse décisionnelle, business model, budget en 2 scénarios « minimal viable » et « ambitieux », arbitrages, recommandations). Session 1 faite (voir `09 Veille stratégique`) ; dossier complet dans `26 Veille stratégique et viabilité`.
 
 ## Équipe
 Loris, Tobias, Eliott (groupe « PFR IKÉASTRE » sur Teams). Projet académique indépendant, non affilié à IKEA.
@@ -24,7 +24,7 @@ Loris, Tobias, Eliott (groupe « PFR IKÉASTRE » sur Teams). Projet académique
 | Dossier | Contenu |
 |---|---|
 | `00 Mémo du projet` | Page HTML pour être à jour sur tout le projet en 5 minutes (pitch, chiffres clés, F01-F16, objectifs, planning, budget, risques, questions pièges, état). À mettre à jour quand un chiffre ou une décision change |
-| `01 Consignes et cours` | Consigne EFN B3CPD ; cours Veille stratégique Session 1 (PDF) et modèle de grille de veille (Part 1) |
+| `01 Consignes et cours` | Consigne EFN B3CPD ; cours Veille stratégique sessions 1 à 5 (PDF), modèle de grille de veille (Part 1), briefs PFR B3 Marketing et Design (Brand Experience 2030), devoir de rattrapage Move&Co |
 | `02 Dossier et oral Gen Z` | Dossier, synthèse 5 slides, sources, `IKEA_Dossier-Complet_GenZ-Personas_V3.pdf` (Loris) ; `Versions Codex (copies)` = dossier stratégique d'équipe `B3CPD_IKEA_Equipe.pdf` et variantes |
 | `03 Personas` | Personas Léa et Noah en texte (les personas complets, dont Inès, sont dans les PDF du dossier 02) |
 | `04 Pilotage agile` | Kit de pilotage (charte, RACI, backlog) `B3CPD_IKEA_Kit_Pilotage_Agile.xlsx`, tableau des 37 livrables en 4 phases, dossier `IKEA_Pilotage-Agile_GenZ_V1.pdf` (Loris) |
@@ -49,6 +49,7 @@ Loris, Tobias, Eliott (groupe « PFR IKÉASTRE » sur Teams). Projet académique
 | `23 Roadmap et rétroplanning` | Partie 07 du dossier final : roadmap 2027-2031 en 4 phases (jalons ◆ et livrables ■ distingués), indicateurs reliés à O1-O4 + suivi du projet, rétroplanning type Gantt construit depuis la date cible (bilan du pilote, 15/12/2028), méthode hybride, critères de passage aux jalons, RACI, fiches des 9 profils. `python build.py` régénère Excel, HTML et PDF. Dates et durées = choix d'équipe |
 | `24 Dossier final` | Dossier final du module Cadrage stratégique & roadmap (dépôt du 19/01/2027) : un seul PDF dans l'ordre du plan (synthèse de cadrage, parties 01 à 07, annexes A journal simulé et B répartition). `python build.py` écrit la couverture, le sommaire, la synthèse, les parties 01-02 et les intercalaires, puis reprend les PDF des dossiers 13, 15, 16, 17, 20, 21, 22, 23 : relancer leur build.py avant si l'un change |
 | `25 Dépôt et épreuves du 19-01` | Fiches de contribution individuelles (½ page, données dans `build.py`, cases « À compléter » à remplir par chacun) et fiche de révision des épreuves individuelles du 19/01 (EF1-EF5 + 3 décisions sur les 5 axes de la justification). `python build.py` régénère les 4 PDF |
+| `26 Veille stratégique et viabilité` | Dossier PFR du cours Veille stratégique (Bloc 1, phase 4, dépôt Moodle par groupe le 20/12/2026 à 18 h) : 12 pages + annexe des sources (veille des 17 infos, synthèse décisionnelle de 16 évolutions, Business Model Canvas, hypothèses critiques, budget minimal viable / ambitieux par phase et par livrable, arbitrages, recommandations). `python build.py` lit `09 Veille stratégique/veille.json` et régénère le PDF ; chaque page s'agrandit seule jusqu'à remplir la page et le script s'arrête si une page déborde |
 | `Avancement.html` + `avancement.js` | Page d'avancement du projet et ses données |
 | `IKEA - Envoi livrables PFR` | Les livrables PFR envoyés le 23/11/2026 |
 
