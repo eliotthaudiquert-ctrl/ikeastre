@@ -53,6 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
+    ["Fiches de contribution (Loris, Tobias, Eliott : premier jet tiré du dépôt, chacun complète la sienne) et préparation des épreuves du 19/01 (5 méthodes EF1-EF5 + 3 décisions rédigées sur les 5 axes)", "25 Dépôt et épreuves du 19-01/Préparation des épreuves du 19-01.pdf"],
     ["Dossier final assemblé (35 p. : couverture, sommaire, synthèse de cadrage, parties 01 à 07 avec un intercalaire qui dit où est chaque élément attendu, annexes) : à relire à trois avant le dépôt du 19/01", "24 Dossier final/Dossier final IKÉASTRE.pdf"],
     ["Mémo du projet : tout IKÉASTRE en 5 minutes (pitch, chiffres clés, fonctionnalités, objectifs, planning, budget, risques, questions pièges, où on en est) : ouvrir dans le navigateur", "00 Mémo du projet/Mémo du projet.html"],
     ["Roadmap et rétroplanning (partie 07 : roadmap en 4 phases 2027-2031, jalons et livrables distingués, indicateurs reliés aux objectifs, rétroplanning type Gantt depuis la date cible du 15/12/2028, méthode hybride, critères de passage aux jalons, matrice RACI, fiches des 9 profils)", "23 Roadmap et rétroplanning/Roadmap et rétroplanning IKEA.pdf"],
@@ -81,6 +82,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 25 Dépôt et épreuves du 19-01 : une fiche de contribution par membre (faits tirés de l'historique GitHub ; Loris et Tobias : compléter les cases jaunes, dont l'usage de l'IA, dans build.py) et une fiche de révision (questionnaire EF1-EF5 + justification écrite : café à Angers, vélo cargo, pilote de 6 mois)." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 24 Dossier final : un seul PDF qui suit le plan du dossier final (fiche d'évaluation du module). Pages écrites : synthèse de cadrage, partie 01 (contexte de la marque, vision, demande / problème / besoin), partie 02 (enjeux, publics, 4 objectifs SMART). Parties 03 à 07 et annexes = nos livrables tels quels. Parties prenantes : vélo cargo retiré (Olvo, mairies). À relire à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "F16 « obtenir de l'aide » (proposée par Tobias dans les matrices) ajoutée au backlog : user story, critères, Should. Backlog, répartition (F16 à Tobias, 15 points contre 13), matrices, présentation, note (23 user stories) et mémo mis à jour : backlog et traçabilité concordent." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 00 Mémo du projet : une page pour être à jour sur tout le projet (avec les questions pièges et quoi répondre). Tiré des livrables existants, rien de nouveau décidé." },
