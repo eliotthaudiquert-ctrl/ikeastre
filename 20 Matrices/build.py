@@ -42,7 +42,7 @@ DOMAINES = [
         ("F11", "Questionnaire de satisfaction dans l'appli", "Must", [T, R],
          "IKEA doit partager l'âge des répondants ; questionnaire à intégrer dans l'appli existante.", "Maintenir"),
         ("F08", "Coworking sur réservation (IKEA Family)", "Should", [O, B, D],
-         "Place disponible à côté du café et de la projection ; baristas et réservation à organiser.", "Tester (pilote 2028)"),
+         "Place disponible à côté du café et de la projection ; barista et réservation à organiser. Ajusté le 18/12 : Angers seulement pendant le pilote.", "Adapter (Angers seulement, dossier 21)"),
         ("F07", "Avantage étudiant", "Could", [B, R],
          "Nature et montant à fixer avec IKEA ; le justificatif étudiant est une donnée personnelle de plus.", "Adapter (règles à définir)"),
     ]),
@@ -56,7 +56,7 @@ DOMAINES = [
         ("F14", "Repost des contenus des jeunes, avec leur accord", "Should", [O, R],
          "Qui demande l'accord, modère et reposte ; droits d'usage des vidéos.", "Maintenir"),
         ("F09", "Inscription aux DJ sets et aux ateliers", "Could", [O, B, R],
-         "Accord du centre commercial, horaires après la fermeture, sécurité du public.", "Tester (pilote 2028)"),
+         "Accord du centre commercial, horaires après la fermeture, sécurité du public. Ajusté le 18/12 : 1 par trimestre et par Compact.", "Adapter (1 par trimestre, dossier 21)"),
     ]),
 ]
 WONT = [("—", "Livraison en vélo cargo en 2 h", "Won't", [],
@@ -92,7 +92,7 @@ TRACE = [
     ]),
     ("Se retrouver", "S'inspirer et rencontrer la marque", "B4", [
         ("O3 · O1", "F08 Coworking sur réservation",
-         "Une place réservée est disponible à l'heure dite ; les ventes des meubles d'exposition du coworking sont suivies pendant le pilote."),
+         "Une place réservée est disponible à l'heure dite ; les ventes des meubles d'exposition du coworking sont suivies pendant le pilote à Angers."),
         ("O4", "F09 DJ sets et ateliers",
          "Inscription confirmée avant l'événement ; nombre de contenus publiés par d'autres qu'IKEA après chaque événement (écoute sociale)."),
         ("O4", "F15 Faux produits en rayon",
@@ -279,7 +279,7 @@ td.o{{font-weight:800;white-space:nowrap}}
 <p class="note">Cibles des objectifs : note de cadrage, partie 02 (échéance 31/12/2031). F16 « obtenir de l'aide » est un ajout proposé le 17/12, absent du backlog : à valider à trois.</p>
 </section>
 <div class="sign"><div><b>Équipe IKÉASTRE</b><br>Loris · Tobias · Eliott — B3 Chef de projet digital &amp; IA, Ynov</div>
-<div style="text-align:right">Version du 17/12/2026 · à valider à trois<br>Concept académique indépendant, non affilié à IKEA. Usage de l'IA : mise en forme faite avec Claude à partir du backlog et de la note de cadrage ; décisions et relecture par l'équipe.</div></div>
+<div style="text-align:right">Version du 18/12/2026 (périmètre ajusté, dossier 21) · à valider à trois<br>Concept académique indépendant, non affilié à IKEA. Usage de l'IA : mise en forme faite avec Claude à partir du backlog et de la note de cadrage ; décisions et relecture par l'équipe.</div></div>
 </div></body></html>"""
 
 
