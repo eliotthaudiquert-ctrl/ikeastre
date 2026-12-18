@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mémo IKÉASTRE · tout le projet en 5 minutes</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#111;--gris:#484848;--doux:#767676;--filet:#e2e2e2;--bleu:#0058a3;--jaune:#ffda1a;--fond:#f5f5f5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans',Arial,sans-serif;color:var(--noir);background:var(--fond);font-size:16px;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+header{background:var(--bleu);color:#fff;padding:34px 0 30px}
+header .wrap{padding-bottom:0}
+.tag{display:inline-block;background:var(--jaune);color:var(--noir);font-weight:800;font-size:12px;padding:3px 9px;border-radius:3px;letter-spacing:.3px}
+h1{font-size:34px;font-weight:800;letter-spacing:-.8px;line-height:1.1;margin:12px 0 8px}
+header p{opacity:.9;max-width:640px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--filet);overflow-x:auto;white-space:nowrap}
+nav .wrap{padding:0 20px;display:flex;gap:4px}
+nav a{display:inline-block;padding:11px 10px;color:var(--gris);text-decoration:none;font-size:13.5px;font-weight:600}
+nav a:hover{color:var(--bleu)}
+section{margin-top:34px;scroll-margin-top:56px}
+h2{font-size:22px;font-weight:800;letter-spacing:-.3px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+h2 span{background:var(--noir);color:#fff;font-size:12px;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.card{background:#fff;border-radius:6px;padding:18px 20px;margin-bottom:10px}
+.pitch{border-left:6px solid var(--jaune);font-size:18px;font-weight:600}
+.pitch b{color:var(--bleu)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.stat{background:#fff;border-radius:6px;padding:14px 16px}
+.stat b{display:block;font-size:26px;font-weight:800;color:var(--bleu);letter-spacing:-.5px;line-height:1.1}
+.stat small{display:block;color:var(--gris);font-size:13.5px;margin-top:4px}
+.stat small b{display:inline;font-size:inherit;color:var(--noir);letter-spacing:0}
+ul.l{list-style:none}
+ul.l li{padding:8px 0;border-bottom:1px solid var(--filet)}
+ul.l li:last-child{border-bottom:0}
+ul.l li b{color:var(--noir)}
+.f{display:inline-block;min-width:60px;font-weight:800;color:var(--bleu);font-size:13px}
+.p{display:inline-block;font-size:11px;font-weight:800;padding:1px 6px;border-radius:3px;margin-left:6px;vertical-align:1px}
+.must{background:var(--bleu);color:#fff}.should{background:#d6e6f5;color:var(--bleu)}.could{background:#eee;color:var(--gris)}
+.no{color:#b00020;font-weight:800}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-radius:6px;overflow:hidden}
+.timeline div{padding:14px 14px 16px;border-right:1px solid var(--filet);border-top:5px solid var(--bleu)}
+.timeline div:last-child{border-right:0}
+.timeline b{display:block;font-size:19px;font-weight:800;color:var(--bleu)}
+.timeline i{display:block;font-style:normal;font-weight:700;margin-bottom:4px}
+.timeline small{color:var(--gris);font-size:13.5px}
+.dates{margin-top:10px}
+.dates li{display:flex;gap:12px}
+.dates li em{font-style:normal;font-weight:800;min-width:96px;color:var(--bleu)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:6px;overflow:hidden;font-size:14.5px}
+td{padding:8px 12px;border-bottom:1px solid var(--filet);vertical-align:top}
+td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+tr.tot td{background:var(--jaune);font-weight:800;border-bottom:0}
+.q{background:#fff;border-radius:6px;padding:14px 18px;margin-bottom:8px}
+.q b{display:block;color:var(--bleu);margin-bottom:3px}
+.q p{color:var(--gris)}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.who div{background:#fff;border-radius:6px;padding:14px 16px}
+.who b{font-size:17px}
+.who small{display:block;color:var(--gris);font-size:13.5px;margin-top:4px}
+.state li{display:flex;gap:10px;align-items:baseline}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;display:inline-block;transform:translateY(1px)}
+.ok{background:#0a8a3a}.todo{background:var(--jaune);outline:1px solid #c9a800}.warn{background:#c8102e}
+.path{font-family:Consolas,monospace;font-size:13px;color:var(--bleu)}
+.honest{background:#fff7d1;border-left:6px solid var(--jaune)}
+footer{margin-top:40px;color:var(--doux);font-size:13px}
+@media (max-width:640px){
+  h1{font-size:27px}
+  .timeline{grid-template-columns:1fr 1fr}
+  .timeline div:nth-child(2){border-right:0}
+  .who{grid-template-columns:1fr}
+  .pitch{font-size:16.5px}
+  td{padding:7px 9px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">MÉMO · À JOUR DU 18/12/2026</span>
+<h1>IKÉASTRE en 5 minutes</h1>
+<p>Tout ce qu'il faut avoir en tête pour répondre à n'importe quelle question sur le projet. Les chiffres viennent de nos livrables, sources dans la note de cadrage.</p>
+</div></header>
+
+<nav><div class="wrap">
+<a href="#pitch">Le pitch</a><a href="#chiffres">Chiffres</a><a href="#offre">Ce qu'on fait</a><a href="#objectifs">Objectifs</a><a href="#planning">Planning</a><a href="#budget">Budget</a><a href="#risques">Risques</a><a href="#pieges">Questions pièges</a><a href="#etat">Où on en est</a><a href="#ou">Où trouver quoi</a>
+</div></nav>
+
+<div class="wrap">
+
+<section id="pitch">
+<h2><span>1</span>Le pitch en 3 phrases</h2>
+<div class="card pitch">Les 18-25 ans ne bloquent pas sur le prix d'IKEA : ils bloquent sur <b>l'accès</b> (pas de voiture, magasin loin, livraison et montage). On fait des <b>IKEA Compact</b> (petits magasins en ville) le réflexe de ceux qui s'installent pour la première fois. On le prouve d'abord avec un <b>pilote de 6 mois en 2028</b> à Limoges, Le Mans et Angers.</div>
+<div class="card">
+<ul class="l">
+<li><b>Problématique du brief :</b> comment IKEA peut renforcer sa proximité avec la Gen Z en associant accessibilité, rapport qualité-prix et humour adapté à ses codes ?</li>
+<li><b>Cible :</b> segment « Premier chez-moi ». Persona <b>Léa</b>, 23 ans, alternante, studio de 24 m², 700 € pour s'installer, sans voiture.</li>
+<li><b>Promesse :</b> « À ta mesure, pas au prix du sur-mesure. »</li>
+<li><b>Ce qu'on a refusé :</b> la carte −10 % de l'idée de départ. IKEA a déjà baissé 450 prix, ça ne règle pas l'accès.</li>
+</ul></div>
+</section>
+
+<section id="chiffres">
+<h2><span>2</span>Les chiffres à savoir par cœur</h2>
+<div class="grid">
+<div class="stat"><b>29 %</b><small>des 18-26 ans n'ont pas le permis</small></div>
+<div class="stat"><b>1/3</b><small>des moins de 30 ans sans voiture</small></div>
+<div class="stat"><b>1,4/5</b><small>IKEA sur Trustpilot (livraison, montage)</small></div>
+<div class="stat"><b>~25 ans</b><small>âge où l'on déménage le plus</small></div>
+<div class="stat"><b>82 % vs 62 %</b><small>des 15-25 ans font plus confiance aux avis d'utilisateurs qu'aux influenceurs</small></div>
+<div class="stat"><b>87 %</b><small>des acheteurs de meubles évitent la réalité augmentée sur téléphone</small></div>
+<div class="stat"><b>+112 %</b><small>de conversion grâce à la visualisation (DFS, ameublement UK)</small></div>
+<div class="stat"><b>35 M€</b><small>investis par IKEA dans ses ouvertures 2026-2030, 10 Compact de plus</small></div>
+</div>
+</section>
+
+<section id="offre">
+<h2><span>3</span>Ce qu'on met en place (backlog F01 à F15)</h2>
+<div class="card"><ul class="l">
+<li><span class="f">F01</span><b>Pièce projetée au sol</b><span class="p must">MUST</span><br>On scanne sa pièce avec IKEA Kreativ, elle est projetée à taille réelle au Compact. On garde ou on remplace ses meubles. C'est notre brique digitale phare.</li>
+<li><span class="f">F02</span><b>Prix livré chez soi</b><span class="p must">MUST</span> : le coût complet à son adresse, avant de payer.</li>
+<li><span class="f">F03-04</span><b>Venir et repartir sans voiture</b><span class="p must">MUST</span> : itinéraire bus et tram, point relais, location d'utilitaire.</li>
+<li><span class="f">F05</span><b>Reprise immédiate</b><span class="p should">SHOULD</span> : son ancien meuble IKEA estimé et déduit du panier.</li>
+<li><span class="f">F06-07</span><b>Kit premier appart + avantage étudiant</b><span class="p should">SHOULD</span><span class="p could">COULD</span></li>
+<li><span class="f">F08</span><b>Café coworking</b><span class="p should">SHOULD</span> sur des meubles d'exposition revendus avec réduction. <b>À Angers seulement</b> pendant le pilote.</li>
+<li><span class="f">F09</span><b>DJ sets et ateliers de personnalisation</b><span class="p could">COULD</span> : <b>1 par trimestre</b> et par Compact.</li>
+<li><span class="f">F10-12</span><b>Mesure</b><span class="p must">MUST</span> : code de campagne en caisse, questionnaire dans l'appli, consentement RGPD.</li>
+<li><span class="f">F13-15</span><b>Viralité</b><span class="p should">SHOULD</span> : vidéo de son moment, repost des contenus des jeunes, faux produits en rayon.</li>
+<li><span class="no">✕</span> <b>Vélo cargo retiré :</b> les Compact sont à 6-8 km du centre, et IKEA France n'a pas de service actif.</li>
+</ul></div>
+<div class="card"><b>La campagne.</b> De faux produits aux noms décalés (AURÅFÄRM, NÖMÖNËY, BLÖKÜS…) façon catalogue, la vidéo « Des meubles pour tous les rebondissements » et des posts sur X. <b>L'idée clé :</b> la com' est portée par les autres. On crée des moments qu'on a envie de filmer, les jeunes postent par envie (sans concours ni réduction), IKEA reposte. 15 micro-influenceurs locaux lancent la boucle.</div>
+</section>
+
+<section id="objectifs">
+<h2><span>4</span>Les 4 objectifs (cibles au 31/12/2031)</h2>
+<div class="grid">
+<div class="stat"><b>×2</b><small><b>O1 Business</b> : nouveaux clients 18-25 ans par Compact et par an</small></div>
+<div class="stat"><b>25 %</b><small><b>O2 Marketing</b> : part de ces nouveaux clients venus par la campagne (code en caisse)</small></div>
+<div class="stat"><b>85 %</b><small><b>O3 Expérience</b> : 18-25 ans satisfaits (4 ou 5 sur 5)</small></div>
+<div class="stat"><b>2 sur 3</b><small><b>O4 Notoriété</b> : contenus sur les Compact publiés par d'autres qu'IKEA</small></div>
+</div>
+<div class="card" style="margin-top:10px">Le point de départ des KPI est <b>mesuré en 2027</b> : aucune donnée publique n'existe. ×2 et 2 sur 3 sont des <b>choix d'équipe</b> assumés.</div>
+</section>
+
+<section id="planning">
+<h2><span>5</span>Le planning : on prouve avant d'investir</h2>
+<div class="timeline">
+<div><b>2027</b><i>Études</i><small>Entretiens, tests de l'humour, prototype, mesure de départ. Pilotées par la direction marketing IKEA.</small></div>
+<div><b>2028</b><i>Pilote</i><small>Juin à novembre, 3 Compact. Chef de projet recruté pour l'année.</small></div>
+<div><b>2029-30</b><i>Généraliser</i><small>Ce qui a marché, dans les Compact existants.</small></div>
+<div><b>2030-31</b><i>Ouvrir</i><small>Nouveaux Compact en villes étudiantes.</small></div>
+</div>
+<div class="card dates" style="margin-top:10px"><ul class="l">
+<li><em>31/03/2027</em><span><b>J1</b> accord sur les données signé (le point critique : sans lui, pas de bilan chiffré)</span></li>
+<li><em>30/06/2027</em><span><b>J2</b> prototype de projection validé</span></li>
+<li><em>15/12/2027</em><span><b>J3</b> situation de départ mesurée</span></li>
+<li><em>15/05/2028</em><span><b>J4</b> go pilote</span></li>
+<li><em>15/12/2028</em><span><b>J6 · date cible</b> : bilan du pilote remis</span></li>
+</ul>
+<p style="margin-top:8px;color:var(--gris);font-size:14.5px"><b>Méthode hybride :</b> des jalons fixes, et des sprints de 2 semaines entre deux jalons. Dates et durées = choix d'équipe.</p></div>
+</section>
+
+<section id="budget">
+<h2><span>6</span>Le budget (études 2027 + pilote 2028, HT)</h2>
+<table>
+<tr><td>Études 2027 (12 entretiens, 2 groupes tests, questionnaire, test du prototype)</td><td>35 700 €</td></tr>
+<tr><td>Pièce projetée (3 sols + licence + pose)</td><td>40 011 €</td></tr>
+<tr><td>Café coworking (Angers)</td><td>20 000 à 50 000 €</td></tr>
+<tr><td>Barista (1 CDD de 6 mois)</td><td>14 414 €</td></tr>
+<tr><td>DJ sets et ateliers (Sacem comprise)</td><td>21 170 €</td></tr>
+<tr><td>Campagne (15 micro-influenceurs + achat d'espace)</td><td>85 000 €</td></tr>
+<tr><td>Chef de projet (1 an)</td><td>76 257 €</td></tr>
+<tr class="tot"><td>Total</td><td>292 552 à 322 552 €</td></tr>
+</table>
+<div class="card" style="margin-top:10px">Avant l'analyse de faisabilité du 18/12, c'était 403 720 à 493 720 €. Café dans un seul Compact et soirées trimestrielles : <b>111 168 à 171 168 € économisés</b>. Moins de 1 % des 35 M€ d'ouvertures d'IKEA.</div>
+</section>
+
+<section id="risques">
+<h2><span>7</span>Les risques qui comptent</h2>
+<div class="card state"><ul class="l">
+<li><span class="dot warn"></span><span><b>IKEA ne partage pas ses données</b> → accord signé dès mars 2027 ; repli : questionnaire anonyme.</span></li>
+<li><span class="dot warn"></span><span><b>La pièce projetée ne marche pas ou sert peu</b> → prototype testé en 2027 ; repli : plan de pièce saisi à la main, ou Kreativ seul.</span></li>
+<li><span class="dot todo"></span><span><b>L'humour est mal reçu</b> → 2 groupes tests ; un humour lié à la marque.</span></li>
+<li><span class="dot todo"></span><span><b>La boucle de contenus ne démarre pas</b> → micro-influenceurs à chaque lancement, moments testés en 2027.</span></li>
+<li><span class="dot todo"></span><span><b>Le coworking prend la place sans faire acheter</b> → sur réservation, suivi des ventes des meubles d'exposition.</span></li>
+</ul>
+<p style="margin-top:8px;color:var(--gris);font-size:14.5px">Registre complet : 12 risques + 4 opportunités dans le dossier 21.</p></div>
+</section>
+
+<section id="pieges">
+<h2><span>8</span>Les questions pièges (et quoi répondre)</h2>
+<div class="q"><b>« Pourquoi pas juste une réduction pour les jeunes ? »</b><p>IKEA a déjà baissé 450 prix. Le vrai frein, c'est l'accès. On garde un avantage étudiant (F07), mais ce n'est pas le cœur.</p></div>
+<div class="q"><b>« Pourquoi les Compact et pas les grands IKEA ? »</b><p>Ils sont en ville et desservis. À Angers, le bus E20 relie le Compact au campus de Belle-Beille et aux gares (86 passages le mercredi).</p></div>
+<div class="q"><b>« Pourquoi projeter au sol plutôt que faire de la réalité augmentée ? »</b><p>87 % des acheteurs de meubles évitent la RA sur téléphone. Au sol, c'est à taille réelle, et là où l'on achète.</p></div>
+<div class="q"><b>« Vous l'avez testé auprès de vrais jeunes ? »</b><p>Pas encore, et on le dit : nos personas sont des profils de travail, et les hypothèses seront testées en 2027 (12 entretiens, groupes tests). C'est justement le rôle des études.</p></div>
+<div class="q"><b>« Comment vous savez si ça marche ? »</b><p>Un code de campagne par canal relevé en caisse (O2), un questionnaire dans l'appli (O3), l'écoute sociale (O4) et les comptes IKEA (O1). Bilan chiffré par action le 15/12/2028.</p></div>
+<div class="q"><b>« Pourquoi le café seulement à Angers ? »</b><p>C'est le poste le plus cher et le plus incertain. On le teste dans un seul Compact, puis on l'étend si le bilan 2028 le justifie.</p></div>
+<div class="q"><b>« Et le RGPD ? »</b><p>Le scan du logement, l'âge et les codes sont des données perso : consentement séparé (F12), validation du DPO, accord de partage signé avant tout (J1).</p></div>
+<div class="q"><b>« Pourquoi l'humour ? »</b><p>IKEA France « The Sleeping Spoils » : +26 % de ventes (chiffre d'agence). Condition : un humour lié à la marque, pas gratuit.</p></div>
+<div class="q"><b>« Vous avez utilisé l'IA ? »</b><p>Oui : la mise en page et la recherche de sources avec Claude, et des voix de synthèse dans la vidéo. Tout est relu par l'équipe, et c'est indiqué dans chaque livrable.</p></div>
+</section>
+
+<section id="etat">
+<h2><span>9</span>Où on en est</h2>
+<div class="who">
+<div><b>Loris</b><small>Personas, ciblage et positionnement (validés le 14/12), pilotage agile. Risques suivis : accès, reprise.</small></div>
+<div><b>Tobias</b><small>Matrices (séance 05), veille. Risques suivis : humour, coworking, contenus, événements.</small></div>
+<div><b>Eliott</b><small>Note de cadrage, backlog, faisabilité, roadmap, vidéo. Risques suivis : projection, données.</small></div>
+</div>
+<div class="card state" style="margin-top:10px"><ul class="l">
+<li><span class="dot ok"></span><span><b>Cadrage stratégique & roadmap :</b> séances 02 à 06 faites (objectifs, note de cadrage, backlog, matrices, faisabilité, écologie et droits). Roadmap (partie 07) faite en avance.</span></li>
+<li><span class="dot todo"></span><span><b>18/01/2027</b> séance 07 (roadmap en cours) · <b>19/01/2027</b> évaluation et dépôt.</span></li>
+<li><span class="dot ok"></span><span><b>Veille stratégique :</b> session 1 faite (grille des 8 champs, angle MARKET).</span></li>
+<li><span class="dot todo"></span><span><b>Dossier PFR Bloc 1 (10 à 12 pages) :</b> synthèse décisionnelle, business model, budget en 2 scénarios, recommandations : à faire.</span></li>
+<li><span class="dot todo"></span><span><b>Campagne :</b> vidéo faite ; carrousel des faux produits, 5 posts X et indicateurs à faire.</span></li>
+<li><span class="dot warn"></span><span><b>À valider à trois :</b> dates du planning, notes de faisabilité, responsables des risques.</span></li>
+</ul></div>
+</section>
+
+<section id="ou">
+<h2><span>10</span>Où trouver quoi</h2>
+<div class="card"><ul class="l">
+<li><b>Tout comprendre en 1 page</b> · <span class="path">19 Récap projet</span></li>
+<li><b>Le document de référence</b> · <span class="path">15 Note de cadrage</span> (sources numérotées)</li>
+<li><b>Les 15 fonctionnalités en détail</b> · <span class="path">16 Backlog</span></li>
+<li><b>Faisabilité, risques, budget avant/après</b> · <span class="path">21 Faisabilité et risques</span></li>
+<li><b>Écologie, accessibilité, droits, RGPD</b> · <span class="path">22 Écologie, inclusion et droits</span></li>
+<li><b>Planning, Gantt, RACI, fiches profils</b> · <span class="path">23 Roadmap et rétroplanning</span></li>
+<li><b>La présentation pour la classe</b> · <span class="path">ikeastre.vercel.app/presentation</span></li>
+<li><b>L'avancement en direct</b> · <span class="path">ikeastre.vercel.app</span></li>
+</ul></div>
+</section>
+
+<footer>Équipe IKÉASTRE · Loris, Tobias, Eliott · B3 Chef de projet digital &amp; IA, Ynov. Concept académique indépendant, non affilié à IKEA. Mémo rédigé avec Claude à partir de nos livrables, à relire par l'équipe.</footer>
+</div>
+</body>
+</html>

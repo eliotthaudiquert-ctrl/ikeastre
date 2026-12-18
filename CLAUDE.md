@@ -23,6 +23,7 @@ Loris, Tobias, Eliott (groupe « PFR IKÉASTRE » sur Teams). Projet académique
 ## Structure du dossier
 | Dossier | Contenu |
 |---|---|
+| `00 Mémo du projet` | Page HTML pour être à jour sur tout le projet en 5 minutes (pitch, chiffres clés, F01-F15, objectifs, planning, budget, risques, questions pièges, état). À mettre à jour quand un chiffre ou une décision change |
 | `01 Consignes et cours` | Consigne EFN B3CPD ; cours Veille stratégique Session 1 (PDF) et modèle de grille de veille (Part 1) |
 | `02 Dossier et oral Gen Z` | Dossier, synthèse 5 slides, sources, `IKEA_Dossier-Complet_GenZ-Personas_V3.pdf` (Loris) ; `Versions Codex (copies)` = dossier stratégique d'équipe `B3CPD_IKEA_Equipe.pdf` et variantes |
 | `03 Personas` | Personas Léa et Noah en texte (les personas complets, dont Inès, sont dans les PDF du dossier 02) |

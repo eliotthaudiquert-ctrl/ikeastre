@@ -53,6 +53,7 @@ window.AVANCEMENT = {
   ],
 
   documents: [
+    ["Mémo du projet : tout IKÉASTRE en 5 minutes (pitch, chiffres clés, fonctionnalités, objectifs, planning, budget, risques, questions pièges, où on en est) : ouvrir dans le navigateur", "00 Mémo du projet/Mémo du projet.html"],
     ["Roadmap et rétroplanning (partie 07 : roadmap en 4 phases 2027-2031, jalons et livrables distingués, indicateurs reliés aux objectifs, rétroplanning type Gantt depuis la date cible du 15/12/2028, méthode hybride, critères de passage aux jalons, matrice RACI, fiches des 9 profils)", "23 Roadmap et rétroplanning/Roadmap et rétroplanning IKEA.pdf"],
     ["Écologie, inclusion, accessibilité, droits (partie 06, séance 06 : mesures et vérifications par enjeu, droits des contenus déjà produits, points de conformité)", "22 Écologie, inclusion et droits/Écologie, inclusion et droits IKEA.pdf"],
     ["Faisabilité et risques (partie 05, format de la séance 06 : 5 dimensions et méthode d'estimation, matrice de 8 fonctionnalités, registre de 12 risques et 4 opportunités, 3 ajustements de périmètre)", "21 Faisabilité et risques/Faisabilité et risques IKEA.pdf"],
@@ -79,6 +80,7 @@ window.AVANCEMENT = {
   ],
 
   journal: [
+    { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 00 Mémo du projet : une page pour être à jour sur tout le projet (avec les questions pièges et quoi répondre). Tiré des livrables existants, rien de nouveau décidé." },
     { date: "18/12/2026", qui: "Tobias", quoi: "Cohérence entre 20 Matrices et 21 Faisabilité et risques : vélo cargo « Abandonner » dans les deux ; F04 « Maintenir » dans les deux ; repli du risque R3 remplacé par un questionnaire anonyme sans données IKEA (les codes de campagne et le questionnaire de l'appli dépendent du même accord), repris dans 15 Note de cadrage et 18 Présentation. À relire à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Nouveau 23 Roadmap et rétroplanning (partie 07, en avance sur la séance 07 du 18/01) : méthode hybride (jalons fixes, sprints de 2 semaines), date cible = bilan du pilote le 15/12/2028, pilote de juin à novembre 2028, chef de projet recruté pour 2028 (la direction marketing pilote les études 2027), RACI et fiches sur les rôles du projet. Dates et durées = choix d'équipe, à valider à trois." },
     { date: "18/12/2026", qui: "Eliott", quoi: "Séance 06 (support S06 de Moodle) : 21 Faisabilité et risques remis au format du cours (matrice avec une phrase ou « à vérifier » par case + pastille 1-3, conclusions maintenir / adapter / tester ; registre « À cause de…, il se peut que…, ce qui entraînerait… » avec rôle responsable + suivi équipe, signal d'alerte, état, 4 opportunités ; ajustements avec valeur préservée et risque accepté). Nouveau 22 Écologie, inclusion et droits (partie 06). Backlog (F08, F09) et matrices mis à jour pour le périmètre ajusté, comme le demande le cours. À valider à trois." },
